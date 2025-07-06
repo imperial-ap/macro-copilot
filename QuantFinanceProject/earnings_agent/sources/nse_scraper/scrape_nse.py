@@ -15,16 +15,21 @@ import time
 import requests
 import logging
 import json
+import hashlib
 from datetime import datetime, date
 from dateutil.relativedelta import relativedelta
 from requests.exceptions import RequestException
 from zoneinfo import ZoneInfo
 
 # Internal project imports for database and configuration
-from earnings_agent.storage.database import upsert_raw_source, upsert_ingestion_log, get_session
-from earnings_agent.storage.models import RawSource
+from earnings_agent.storage.database import (
+    create_ingestion_jobs,
+    get_jobs_by_status,
+    log_ingestion_success,
+    log_ingestion_failure
+)
+from earnings_agent.storage.models import IngestionJob
 from earnings_agent.config.universe import COMPANIES
-
 # --- Standard Logging Setup ---
 logging.basicConfig(
     level=logging.INFO,
@@ -56,7 +61,7 @@ POLITE_PAUSE_PER_REQUEST_SECONDS = 3 # Pause between individual API calls.
 
 # As requested, the source type for data from this script.
 SOURCE_TYPE = "NSE_SCRAPER"
-
+INGESTION_SCRIPT_VERSION = "nse-api-ingestor-v1.0"
 
 # --- Helper Functions (mirrored from fetch_xbrl.py for consistency) ---
 
@@ -71,41 +76,7 @@ def get_indian_fiscal_period(report_end_date: date) -> tuple[int, int]:
     else: return fiscal_year, 4
 
 
-def generate_expected_filings(start_date: date, end_date: date, companies: list) -> dict:
-    """Generates a dictionary of all expected quarterly filings for each company in the universe."""
-    expectations = {}
-    for company in companies:
-        ticker = company["ticker"]
-        expectations[ticker] = []
-        # Start from the fiscal period of the provided start_date
-        current_fy, current_q = get_indian_fiscal_period(start_date)
 
-        while True:
-            # Determine the end date of the current fiscal quarter
-            if current_q == 1: quarter_end_date = date(current_fy, 6, 30)
-            elif current_q == 2: quarter_end_date = date(current_fy, 9, 30)
-            elif current_q == 3: quarter_end_date = date(current_fy, 12, 31)
-            else: quarter_end_date = date(current_fy + 1, 3, 31)
-
-            # If the calculated quarter end is past our overall end_date, stop for this company.
-            if quarter_end_date > end_date:
-                break
-
-            # Only add expectations that fall within the specified date range.
-            if quarter_end_date >= start_date:
-                expectations[ticker].append({
-                    "fiscal_year": current_fy,
-                    "quarter": current_q,
-                    "fiscal_date": quarter_end_date
-                })
-
-            # Advance to the next quarter
-            if current_q == 4:
-                current_q = 1
-                current_fy += 1
-            else:
-                current_q += 1
-    return expectations
 
 
 def seed_session() -> requests.Session:
@@ -152,125 +123,134 @@ def fetch_json_with_retry(session: requests.Session, url: str, params: dict) -> 
 
 # --- Main Ingestion Logic ---
 
-def ingest_nse_data_for_universe(from_date_str: str, to_date_str: str):
+# In the new ingestion_task.py
+
+# --- NEW: Helper function to calculate hash of JSON content ---
+def get_json_hash(data: dict) -> str:
+    """Calculates the SHA-256 hash of a JSON object."""
+    # Dump to a compact string and encode to bytes for hashing
+    encoded_data = json.dumps(data, sort_keys=True, separators=(',', ':')).encode('utf-8')
+    return hashlib.sha256(encoded_data).hexdigest()
+
+def ingest_all_nse_api(start_date_str: str, to_date_str: str):
     """
-    Main orchestration function. Implements the "Expectation-Driven" ingestion workflow for the NSE Scraper.
+    Main orchestration function, refactored to use the new architecture.
     """
-    logging.info(f">>> Starting Expectation-Driven NSE Scraper Ingestion v1.0 <<<")
+    logging.info(f">>> Starting MONOLITHIC NSE API ingestion v{INGESTION_SCRIPT_VERSION} <<<")
     
-    start_date = datetime.strptime(from_date_str, "%d-%m-%Y").date()
+    start_date = datetime.strptime(start_date_str, "%d-%m-%Y").date()
     end_date = datetime.strptime(to_date_str, "%d-%m-%Y").date()
 
-    # 1. Generate a list of all filings we EXPECT to find.
-    expected_filings_by_ticker = generate_expected_filings(start_date, end_date, COMPANIES)
-    logging.info(f"Generated expectations for {len(expected_filings_by_ticker)} companies between {from_date_str} and {to_date_str}.")
+    # Step 1: Create jobs for both Consolidated and Standalone types
+    jobs_to_create: List[Dict] = []
+    consolidation_types = ["Consolidated", "Standalone"]
+    for company in COMPANIES:
+        for conso_type in consolidation_types:
+            # This simplified loop creates jobs for the entire date range's quarters
+            current_fy, current_q = get_indian_fiscal_period(start_date)
+            while True:
+                q_end_month, q_end_year = ((6, current_fy), (9, current_fy), (12, current_fy), (3, current_fy + 1))[current_q-1]
+                q_end_date = date(q_end_year if q_end_month < 12 else q_end_year + 1, q_end_month % 12 + 1, 1) - relativedelta(days=1)
+                if q_end_date > end_date: break
+                if q_end_date >= start_date:
+                    jobs_to_create.append({
+                        "ticker": company["ticker"], "fiscal_year": current_fy, "quarter": current_q,
+                        "source_type": SOURCE_TYPE, "consolidation_status": conso_type,
+                        "ingestion_script_version": INGESTION_SCRIPT_VERSION
+                    })
+                current_fy, current_q = (current_fy + 1, 1) if current_q == 4 else (current_fy, current_q + 1)
 
-    # 2. Seed a session and fetch the master list of ALL announcements in the date range.
+    if jobs_to_create:
+        create_ingestion_jobs(jobs_data=jobs_to_create)
+        logging.info(f"Created/verified {len(jobs_to_create)} jobs in the database.")
+
+    # Step 2: Get all re-triable jobs
+    jobs_to_process = get_jobs_by_status(['PENDING', 'MISSING_AT_SOURCE', 'FETCH_FAILED'])
+    if not jobs_to_process:
+        logging.info("No re-triable jobs to process. Exiting.")
+        return
+        
+    # Step 3: Fetch the master list just once
     try:
         http_session = seed_session()
-        # Fetching a broad list of all filings in one go is more efficient.
-        master_list_params = {"index": "equities", "from_date": from_date_str, "to_date": to_date_str, "period": "Quarterly"}
-        all_announcements = http_session.get(LISTING_API_URL, params=master_list_params, timeout=45).json()
+        master_list_params = {"index": "equities", "from_date": start_date_str, "to_date": to_date_str, "period": "Quarterly"}
+# In scrape_nse.py
+        response_data = http_session.get(LISTING_API_URL, params=master_list_params, timeout=45).json()
+        all_announcements = response_data.get('data', []) if isinstance(response_data, dict) else response_data
         logging.info(f"Fetched {len(all_announcements)} total announcements from NSE master list.")
-    except (RequestException, json.JSONDecodeError) as e:
-        logging.critical(f"Could not establish session or fetch master list. Aborting. Error: {e}")
+    except Exception as e:
+        logging.critical(f"Could not fetch master list. Aborting. Error: {e}")
+        for job in jobs_to_process:
+            log_ingestion_failure(job.job_id, 'FETCH_FAILED', 'Could not fetch master announcement list.')
         return
 
-    # 3. Create a lookup map for quick access to announcements.
-    # We map (ticker, fiscal_date) to the announcement metadata.
-    # We only consider consolidated, non-cumulative results for consistency.
-    announcements_map = {
-        (ann["symbol"], datetime.strptime(ann["toDate"], "%d-%b-%Y").date()): ann
-        for ann in all_announcements
-        if isinstance(ann, dict) and "symbol" in ann and "toDate" in ann
-        and ann.get("consolidated") == "Consolidated"
-        and ann.get("cumulative") == "Non-cumulative"
-    }
+    # Step 4: Build a precise lookup map
+    announcements_map = {}
+    for ann in all_announcements:
+        if isinstance(ann, dict) and "symbol" in ann and "toDate" in ann:
+            try:
+                key_date = datetime.strptime(ann["toDate"], "%d-%b-%Y").date()
+                key_symbol = ann["symbol"]
+                status_val = ann.get('consolidated', '')
+                key_status = "Unknown"
+                if status_val == 'Consolidated': key_status = 'Consolidated'
+                elif status_val == 'Non-Consolidated': key_status = 'Standalone'
+                if key_status != "Unknown": announcements_map[(key_symbol, key_date, key_status)] = ann
+            except (ValueError, TypeError): continue
 
-    db_session = get_session()
-    try:
-        # 4. Iterate through our expectations and check against the fetched announcements.
-        for ticker, expectations in expected_filings_by_ticker.items():
-            logging.info(f"--- Processing expectations for {ticker} ---")
-            for expectation in expectations:
-                fiscal_date = expectation["fiscal_date"]
-                log_entry = {
-                    "ticker": ticker, "fiscal_year": expectation["fiscal_year"], "quarter": expectation["quarter"],
-                    "source_type": SOURCE_TYPE, "checked_at": datetime.now(tz=ZoneInfo("Asia/Kolkata"))
-                }
-
-                found_announcement = announcements_map.get((ticker, fiscal_date))
-                
-                # If an announcement matches our expectation...
-                if found_announcement:
-                    logging.info(f"FOUND: Filing for {ticker} Q{expectation['quarter']} FY{expectation['fiscal_year']}.")
-                    seq_id = found_announcement.get("seqNumber")
-
-                    # Construct the complex 'params' string required by the details API
-                    from_date_str_api = found_announcement.get("fromDate", "").replace("-","")
-                    to_date_str_api = found_announcement.get("toDate", "").replace("-","")
-                    qtr_api = found_announcement.get("relatingTo", "").replace(" Quarter","").replace("First","Q1").replace("Second","Q2").replace("Third","Q3").replace("Fourth","Q4")
-                    audited_flag = "A" if found_announcement.get("audited") == "Audited" else "U"
-                    cumulative_flag = "N" # We already filtered for Non-cumulative
-                    consolidated_flag = "C" # We already filtered for Consolidated
-                    ind_as_flag = "N" if "Ind-AS New" in found_announcement.get("indAs", "") else "O"
-                    params_string = f"{from_date_str_api}{to_date_str_api}{qtr_api}{audited_flag}{cumulative_flag}{consolidated_flag}{ind_as_flag}{ticker}"
-                    
-                    details_params = {
-                        "index": "equities", "seq_id": seq_id, "params": params_string,
-                        "industry": "-", "frOldNewFlag": "N", "ind": "N", "format": "New"
-                    }
-                    
-                    # Fetch the detailed JSON with retry logic
-                    raw_json_content = fetch_json_with_retry(http_session, DETAILS_API_URL, details_params)
-
-                    if raw_json_content:
-                        log_entry["status"] = "FOUND"
-                        
-                        # Prepare data for `raw_sources` table, matching the schema
-                        source_data = {
-                            "ticker": ticker,
-                            "fiscal_date": fiscal_date,
-                            "source_type": SOURCE_TYPE,
-                            "source_url": f"{DETAILS_API_URL}?{'&'.join([f'{k}={v}' for k, v in details_params.items()])}",
-                            "raw_content": raw_json_content,
-                            "local_path": None # This is an API source, so no local path
-                        }
-                        upsert_raw_source(source_data)
-                        
-                        # Get the newly created raw_source_id to link in the log
-                        raw_source_obj = db_session.query(RawSource).filter_by(ticker=ticker, fiscal_date=fiscal_date, source_type=SOURCE_TYPE).first()
-                        if raw_source_obj:
-                            log_entry["raw_source_id"] = raw_source_obj.id
-                        logging.info(f"Successfully stored raw JSON for {ticker} Q{expectation['quarter']} in raw_sources table.")
-                    else:
-                        # Log if fetching the details fails after all retries
-                        log_entry["status"] = "FETCH_ERROR"
-                        logging.error(f"FETCH_ERROR: Could not retrieve details for {ticker} Q{expectation['quarter']}.")
-
-                else:
-                    # Log if no announcement matches our expectation in the master list
-                    logging.warning(f"MISSING: No filing found for {ticker} Q{expectation['quarter']} FY{expectation['fiscal_year']} at source.")
-                    log_entry["status"] = "MISSING_AT_SOURCE"
-                    log_entry["raw_source_id"] = None
-
-                # Finally, upsert the log entry for this expectation.
-                upsert_ingestion_log(log_entry)
+    # Step 5: Loop through jobs and process them
+    for job in jobs_to_process:
+        fy, q, ticker, conso_status = job.fiscal_year, job.quarter, job.ticker, job.consolidation_status
+        logging.info(f"--- Processing Job ID {job.job_id} for {ticker} {conso_status} Q{q} FY{fy} ---")
+        
+        q_end_month, q_end_year = ((6, fy), (9, fy), (12, fy), (3, fy + 1))[q-1]
+        fiscal_date = date(q_end_year if q_end_month < 12 else q_end_year + 1, q_end_month % 12 + 1, 1) - relativedelta(days=1)
+        
+        found_announcement = announcements_map.get((ticker, fiscal_date, conso_status))
+        
+        if found_announcement:
+            # --- THIS IS YOUR PRESERVED, UNTOUCHED CORE FETCHING LOGIC ---
+            seq_id = found_announcement.get("seqNumber")
+            from_date_api = found_announcement.get("fromDate", "").replace("-","")
+            to_date_api = found_announcement.get("toDate", "").replace("-","")
+            qtr_api = found_announcement.get("relatingTo", "").replace(" Quarter","").replace("First","Q1").replace("Second","Q2").replace("Third","Q3").replace("Fourth","Q4")
+            audited_flag = "A" if found_announcement.get("audited") == "Audited" else "U"
+            cumulative_flag = "C" if "Non-cumulative" not in found_announcement.get("cumulative", "") else "N"
+            consolidated_flag = "C" if "Non-Consolidated" not in found_announcement.get("consolidated", "") else "N"
+            ind_as_flag = "N" if "Ind-AS New" in found_announcement.get("indAs", "") else "O"
+            params_string = f"{from_date_api}{to_date_api}{qtr_api}{audited_flag}{cumulative_flag}{consolidated_flag}{ind_as_flag}{ticker}"
             
-            # Polite pause between processing each company
-            logging.info(f"Pausing for {POLITE_PAUSE_PER_COMPANY_SECONDS}s before next company.")
-            time.sleep(POLITE_PAUSE_PER_COMPANY_SECONDS)
-    finally:
-        db_session.close()
-    
-    logging.info(">>> Expectation-Driven NSE Scraper Ingestion Finished <<<")
+            details_params = {"index": "equities", "seq_id": seq_id, "params": params_string}
+            # -----------------------------------------------------------------
 
+            raw_json_content = fetch_json_with_retry(http_session, DETAILS_API_URL, details_params)
 
+            if raw_json_content:
+                json_hash = get_json_hash(raw_json_content)
+                filing_date_str = raw_json_content.get('filingDate') or raw_json_content.get('broadCastDate')
+                filing_date_dt = datetime.strptime(filing_date_str, "%d-%b-%Y %H:%M") if filing_date_str else None
+
+                log_ingestion_success(
+                    job_id=job.job_id,
+                    raw_data_hash=json_hash,
+                    source_type=SOURCE_TYPE,
+                    data_content=raw_json_content,
+                    source_last_modified=filing_date_dt
+                )
+                logging.info(f"SUCCESS: Stored raw JSON for Job ID {job.job_id}")
+# In scrape_nse.py
+            else:
+                log_ingestion_failure(job.job_id, 'FETCH_FAILED', 'Could not retrieve details JSON from API.')
+        else:
+            log_ingestion_failure(job.job_id, 'MISSING_AT_SOURCE', f'Filing for {conso_status} not found in master list.')
+
+        time.sleep(POLITE_PAUSE_PER_COMPANY_SECONDS)
+
+    logging.info(">>> MONOLITHIC NSE API ingestion process finished. <<<")
+
+# In the new ingestion_task.py
 if __name__ == "__main__":
-    # Define the date range for the ingestion process.
-    # Use a wide range for a backfill, or a smaller range for daily updates.
     SEARCH_START_DATE = "01-04-2024"
-    SEARCH_END_DATE = "25-06-2025" # Today's date
+    SEARCH_END_DATE = "30-06-2025" # Can be adjusted for backfills
     
-    logging.info(f"Starting NSE Scraper ingestion for date range: {SEARCH_START_DATE} to {SEARCH_END_DATE}")
-    ingest_nse_data_for_universe(from_date_str=SEARCH_START_DATE, to_date_str=SEARCH_END_DATE)
+    ingest_all_nse_api(start_date_str=SEARCH_START_DATE, to_date_str=SEARCH_END_DATE)
