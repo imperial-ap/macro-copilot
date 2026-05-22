@@ -1,0 +1,2966 @@
+{
+  "/Volumes/Student B/Macro/Macro_Copilot/UI/macro-copilot-dashboard-polished/vite.config.d.ts": {
+    "mtime": 1776616931.405904,
+    "hash": "9fcf75521f4c43fd8b75300e0f63b867"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/UI/macro-copilot-dashboard-polished/vite.config.js": {
+    "mtime": 1776616931.3751872,
+    "hash": "91e2481ad118ccdfe95dbc5552122475"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/UI/macro-copilot-dashboard-polished/tailwind.config.ts": {
+    "mtime": 1778982035.3382154,
+    "hash": "d7909d7487fa6423724857f9ef246cef"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/UI/macro-copilot-dashboard-polished/vite.config.ts": {
+    "mtime": 1776524002.5058222,
+    "hash": "3987ccb4af5c03f6aea0419f39592869"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/UI/macro-copilot-dashboard-polished/postcss.config.js": {
+    "mtime": 1776524002.4899979,
+    "hash": "c735540bb63936a123bc867d950c9f69"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/UI/macro-copilot-dashboard-polished/scripts/run_build_tests.mjs": {
+    "mtime": 1778982035.2994206,
+    "hash": "978a247769ffb2fac337dd25aea4640b"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/UI/macro-copilot-dashboard-polished/src/App.tsx": {
+    "mtime": 1778982035.2996814,
+    "hash": "47e085b62a4f3a3dd8ae2753e41fa816"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/UI/macro-copilot-dashboard-polished/src/main.tsx": {
+    "mtime": 1776524002.500456,
+    "hash": "16507ff9cb1dc5b560a1986f85d48643"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/UI/macro-copilot-dashboard-polished/src/vite-env.d.ts": {
+    "mtime": 1778982035.337838,
+    "hash": "7be8afadc963be3671139fd8fbc0c7b7"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/UI/macro-copilot-dashboard-polished/src/types/rates.ts": {
+    "mtime": 1778982035.3374732,
+    "hash": "1f5c78b193357b266889d2742674b8a1"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/UI/macro-copilot-dashboard-polished/src/types/artifacts.ts": {
+    "mtime": 1778982035.336643,
+    "hash": "32fe4455d67aa34e1a85ca4c9b0d1b7f"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/UI/macro-copilot-dashboard-polished/src/types/workflows.ts": {
+    "mtime": 1778982035.3377135,
+    "hash": "05c09194219961b108d07cbf7ba0aa9d"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/UI/macro-copilot-dashboard-polished/src/types/copilot.ts": {
+    "mtime": 1778982035.3368454,
+    "hash": "67d2e41d75bab65b147e24af27d67403"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/UI/macro-copilot-dashboard-polished/src/types/library.ts": {
+    "mtime": 1778982035.337042,
+    "hash": "e913c69b263f7c079f6f1eb190f27a57"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/UI/macro-copilot-dashboard-polished/src/context/CopilotContext.tsx": {
+    "mtime": 1778982035.3344605,
+    "hash": "a80691370b83a75cd48f67d26b7d9ba7"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/UI/macro-copilot-dashboard-polished/src/utils/cn.ts": {
+    "mtime": 1776524002.5019944,
+    "hash": "cf5aeaf9400918daeea14c37719e768f"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/UI/macro-copilot-dashboard-polished/src/components/ui/Sparkline.tsx": {
+    "mtime": 1778982035.3340414,
+    "hash": "280c5695fa2c57ff7407ef81793f39ba"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/UI/macro-copilot-dashboard-polished/src/components/ui/TerminalCard.tsx": {
+    "mtime": 1776524002.498193,
+    "hash": "28825b3d4361d7b6234b04b5309b2d2d"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/UI/macro-copilot-dashboard-polished/src/components/ui/TopNav.tsx": {
+    "mtime": 1778982035.3342202,
+    "hash": "35ffc785c9dc22ee1d86864368375b40"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/UI/macro-copilot-dashboard-polished/src/components/monitor/RatesDataProvider.tsx": {
+    "mtime": 1778982035.3319895,
+    "hash": "81af1b407f8651b379d2178823e52204"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/UI/macro-copilot-dashboard-polished/src/components/monitor/defaults.ts": {
+    "mtime": 1778982035.3323934,
+    "hash": "5e26f31dcf22521b5500a9e57630c838"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/UI/macro-copilot-dashboard-polished/src/components/monitor/WidgetCard.tsx": {
+    "mtime": 1778982035.3320808,
+    "hash": "d79d5949ed5ffb6b0bb45236e234cbce"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/UI/macro-copilot-dashboard-polished/src/components/monitor/registry.ts": {
+    "mtime": 1778982035.332492,
+    "hash": "dca2504291817149941a8849871ce579"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/UI/macro-copilot-dashboard-polished/src/components/monitor/MonitorHeader.tsx": {
+    "mtime": 1778982035.3316896,
+    "hash": "f7855e81fe83c2a2e7457b4db5c2cfca"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/UI/macro-copilot-dashboard-polished/src/components/monitor/WidgetRenderer.tsx": {
+    "mtime": 1778982035.3323243,
+    "hash": "5c1680662c38454fd83aa1e8f84d8a0d"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/UI/macro-copilot-dashboard-polished/src/components/monitor/MonitorPage.tsx": {
+    "mtime": 1778982035.3319166,
+    "hash": "0a674d7bbd76239b83072d9868bd1de0"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/UI/macro-copilot-dashboard-polished/src/components/monitor/WidgetGrid.tsx": {
+    "mtime": 1778982035.3322554,
+    "hash": "3e1c7a7813328b3a71a538526f6bcc8c"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/UI/macro-copilot-dashboard-polished/src/components/monitor/WidgetCatalogModal.tsx": {
+    "mtime": 1778982035.3321788,
+    "hash": "57c593d4fc1dce6b082cde3a39faf532"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/UI/macro-copilot-dashboard-polished/src/components/monitor/widgets/CurveSpreadsWidget.tsx": {
+    "mtime": 1778982035.3331304,
+    "hash": "abe394eb14a8d79e82b244dce548eb67"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/UI/macro-copilot-dashboard-polished/src/components/monitor/widgets/shared.tsx": {
+    "mtime": 1778982035.3337061,
+    "hash": "0be5dd43c90e94cee65bb0fc4b693961"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/UI/macro-copilot-dashboard-polished/src/components/monitor/widgets/SpreadChartWidget.tsx": {
+    "mtime": 1778982035.3333313,
+    "hash": "1d2604593567e48497fe2452d74defc3"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/UI/macro-copilot-dashboard-polished/src/components/monitor/widgets/CurveClassifierWidget.tsx": {
+    "mtime": 1778982035.3330107,
+    "hash": "b9e7cdd8fc6c6f33725454d3098e57c5"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/UI/macro-copilot-dashboard-polished/src/components/monitor/widgets/CrossMarketSpreadsWidget.tsx": {
+    "mtime": 1778982035.3326948,
+    "hash": "b97799cf5122451ddc0ecf1d3686694f"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/UI/macro-copilot-dashboard-polished/src/components/monitor/widgets/YieldSnapshotWidget.tsx": {
+    "mtime": 1778982035.333616,
+    "hash": "de9f3316c277b0426ef8a946aae80fb9"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/UI/macro-copilot-dashboard-polished/src/components/monitor/widgets/CrossMarketSpreadWidget.tsx": {
+    "mtime": 1778982035.332618,
+    "hash": "54c2402e69fa5366dc2cd6639229c447"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/UI/macro-copilot-dashboard-polished/src/components/monitor/widgets/YieldLevelWidget.tsx": {
+    "mtime": 1778982035.3335054,
+    "hash": "40ee1076bf892ab345bc62d347af44f6"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/UI/macro-copilot-dashboard-polished/src/components/monitor/widgets/ScannerWidget.tsx": {
+    "mtime": 1778982035.3332336,
+    "hash": "bbb6329d5238ae46ed56ddfa5254405c"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/UI/macro-copilot-dashboard-polished/src/components/ask/AskPage.tsx": {
+    "mtime": 1778982035.300452,
+    "hash": "6377b80ce6ced0e7a94c3a9816b6a773"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/UI/macro-copilot-dashboard-polished/src/components/ask/Composer.tsx": {
+    "mtime": 1778982035.3005385,
+    "hash": "ab18a6608fbf1c1e6cab2fac3eac73c6"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/UI/macro-copilot-dashboard-polished/src/components/ask/ThreadsRail.tsx": {
+    "mtime": 1778982035.3010368,
+    "hash": "8e7fe8508cf3c42f8d8e765a75e2a0c9"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/UI/macro-copilot-dashboard-polished/src/components/ask/EmptyState.tsx": {
+    "mtime": 1778982035.3007731,
+    "hash": "bb0d45e59f1ca06ef8a42fe766f4cd89"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/UI/macro-copilot-dashboard-polished/src/components/ask/ContextRail.tsx": {
+    "mtime": 1778982035.3006136,
+    "hash": "dd96db3a26df52ad877e763fa3c1837f"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/UI/macro-copilot-dashboard-polished/src/components/ask/ConversationCanvas.tsx": {
+    "mtime": 1778982035.300695,
+    "hash": "ad1dcdcf7881fdf3aacadd322b18c534"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/UI/macro-copilot-dashboard-polished/src/components/ask/messages/FollowUps.tsx": {
+    "mtime": 1778982035.3027148,
+    "hash": "516f52ce0f77dc4503af5cd68e34ccb1"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/UI/macro-copilot-dashboard-polished/src/components/ask/messages/ProseAnswer.tsx": {
+    "mtime": 1778982035.3029585,
+    "hash": "a0cbfe5ad710f2fa28d63c17bfc9f818"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/UI/macro-copilot-dashboard-polished/src/components/ask/messages/ActionRow.tsx": {
+    "mtime": 1778982035.3023036,
+    "hash": "a75e6235369493c9f26362237f4f7eb6"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/UI/macro-copilot-dashboard-polished/src/components/ask/messages/RoutingStrip.tsx": {
+    "mtime": 1778982035.3032298,
+    "hash": "61446546afd4eb744e30e733b4b004b3"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/UI/macro-copilot-dashboard-polished/src/components/ask/messages/AssistantResearchCard.tsx": {
+    "mtime": 1778982035.3023906,
+    "hash": "febb6655733559d0823f02dcb76e22d7"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/UI/macro-copilot-dashboard-polished/src/components/ask/messages/UserMessage.tsx": {
+    "mtime": 1778982035.3034587,
+    "hash": "57c25d316bb21f55bd8a7f9cbac43a75"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/UI/macro-copilot-dashboard-polished/src/components/ask/messages/ResultCanvas.tsx": {
+    "mtime": 1778982035.3031492,
+    "hash": "245eb5d7b658f60b21c11d41ed0bd4ef"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/UI/macro-copilot-dashboard-polished/src/components/ask/messages/ProvenanceRow.tsx": {
+    "mtime": 1778982035.3030407,
+    "hash": "4470ee13fef6fe16331e653b69763923"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/UI/macro-copilot-dashboard-polished/src/components/ask/messages/ThinkingState.tsx": {
+    "mtime": 1778982035.3033023,
+    "hash": "018b86f0e5544389306f361624e7ec54"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/UI/macro-copilot-dashboard-polished/src/components/ask/messages/DagStrip.tsx": {
+    "mtime": 1778982035.302481,
+    "hash": "d7c445389a067df8ab37026313c48eef"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/UI/macro-copilot-dashboard-polished/src/components/ask/messages/ToolTrace.tsx": {
+    "mtime": 1778982035.3033788,
+    "hash": "a92a866c84d0a8daf778b140db04c7ed"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/UI/macro-copilot-dashboard-polished/src/components/ask/context-rail/ProvenancePanel.tsx": {
+    "mtime": 1778982035.3012536,
+    "hash": "0a6491e12e886f38df3247a5912a8fda"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/UI/macro-copilot-dashboard-polished/src/components/ask/context-rail/WorkingSetPanel.tsx": {
+    "mtime": 1778982035.3013334,
+    "hash": "511b89f41c17e7552399aae742e230d7"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/UI/macro-copilot-dashboard-polished/src/components/ask/context-rail/MethodologyPanel.tsx": {
+    "mtime": 1778982035.3011684,
+    "hash": "ef4b9495654e777862196db8d0c10122"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/UI/macro-copilot-dashboard-polished/src/components/ask/lib/parseInlineTokens.ts": {
+    "mtime": 1778982035.3018672,
+    "hash": "8344c88ceb32f585da44385d7662d77f"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/UI/macro-copilot-dashboard-polished/src/components/ask/lib/startingPoints.ts": {
+    "mtime": 1778982035.301942,
+    "hash": "12700181cc2ada7934e66e74d8482f90"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/UI/macro-copilot-dashboard-polished/src/components/ask/lib/followUps.ts": {
+    "mtime": 1778982035.301788,
+    "hash": "cc06af4a30340dfefd380b2ed8309d01"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/UI/macro-copilot-dashboard-polished/src/components/ask/lib/deriveContext.ts": {
+    "mtime": 1778982035.3016324,
+    "hash": "983766f9df5b36b8bfc416a5ad7a8f23"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/UI/macro-copilot-dashboard-polished/src/components/ask/lib/deriveDagNodes.ts": {
+    "mtime": 1778982035.301715,
+    "hash": "cceba4bb9d4f105663a942f7dd024545"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/UI/macro-copilot-dashboard-polished/src/components/copilot/ToolExecutionTrace.tsx": {
+    "mtime": 1776783821.6658058,
+    "hash": "feb0b0e69102fc19a4f90515d34f4084"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/UI/macro-copilot-dashboard-polished/src/components/copilot/WorkflowResultCard.tsx": {
+    "mtime": 1778627721.4575038,
+    "hash": "86859911a805817e339f2c530322e7f6"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/UI/macro-copilot-dashboard-polished/src/components/copilot/WorkspaceButton.tsx": {
+    "mtime": 1778982035.3296213,
+    "hash": "bd51a589f5c37854c5f03441f7f35a40"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/UI/macro-copilot-dashboard-polished/src/components/copilot/ChatMessage.tsx": {
+    "mtime": 1777980748.6315122,
+    "hash": "37bef0de3b16aa6da05545da1accd80a"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/UI/macro-copilot-dashboard-polished/src/components/layout/AppShell.tsx": {
+    "mtime": 1778982035.3297663,
+    "hash": "734aa08b5d2df06c0b021bfae80278f0"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/UI/macro-copilot-dashboard-polished/src/components/layout/ChatDrawer.tsx": {
+    "mtime": 1778982035.3299212,
+    "hash": "369543e34d94e975a6ade2ecec2a8cd2"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/UI/macro-copilot-dashboard-polished/src/components/layout/Sidebar.tsx": {
+    "mtime": 1778982035.3300626,
+    "hash": "3cda96bec07f0586d1154d45d7d8ed37"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/UI/macro-copilot-dashboard-polished/src/components/agents/AgentPlaceholderPage.tsx": {
+    "mtime": 1778982035.3000555,
+    "hash": "b9f715f07f67f9f9c4891fec9d1c4f4c"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/UI/macro-copilot-dashboard-polished/src/components/agents/RatesAgentPage.tsx": {
+    "mtime": 1778982035.3003206,
+    "hash": "feb70d33d1282a4668e12683b78c9373"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/UI/macro-copilot-dashboard-polished/src/components/library/CategoryChips.tsx": {
+    "mtime": 1778982035.3302717,
+    "hash": "dcd6806f230c68dccd1623b1e73a16bf"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/UI/macro-copilot-dashboard-polished/src/components/library/LibraryTabs.tsx": {
+    "mtime": 1778982035.3309712,
+    "hash": "13e7623d6725240feb6178295e4aea1f"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/UI/macro-copilot-dashboard-polished/src/components/library/LibraryHeader.tsx": {
+    "mtime": 1778982035.3307345,
+    "hash": "bb9b7a457c1522b5cb85daeea6f59d87"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/UI/macro-copilot-dashboard-polished/src/components/library/AgentStrip.tsx": {
+    "mtime": 1778982035.330196,
+    "hash": "267f6eabaf9a3d75c628728820bf87a3"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/UI/macro-copilot-dashboard-polished/src/components/library/ToolCardGrid.tsx": {
+    "mtime": 1778982035.331362,
+    "hash": "3dd596fcc6991251c59d0ff6ba7b9f47"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/UI/macro-copilot-dashboard-polished/src/components/library/ToolDetailDrawer.tsx": {
+    "mtime": 1778982035.3314598,
+    "hash": "8396db412012136ca273f01b3855660c"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/UI/macro-copilot-dashboard-polished/src/components/library/InstrumentStrip.tsx": {
+    "mtime": 1778982035.3303454,
+    "hash": "05ac7bb9fe16c0c624cecedd8658d387"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/UI/macro-copilot-dashboard-polished/src/components/library/LibrarySearch.tsx": {
+    "mtime": 1778982035.3308938,
+    "hash": "bdc8b63b47cae4147a3f523714cb609e"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/UI/macro-copilot-dashboard-polished/src/components/library/ToolCard.tsx": {
+    "mtime": 1778982035.3312895,
+    "hash": "acc3d983bb65f9c75a67069fc24d988d"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/UI/macro-copilot-dashboard-polished/src/components/library/LibraryPage.tsx": {
+    "mtime": 1778982035.3308244,
+    "hash": "205a5d4b92282d2d3d24545775fb3a1e"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/UI/macro-copilot-dashboard-polished/src/components/library/lib/prettyTitle.ts": {
+    "mtime": 1778982035.3315794,
+    "hash": "5faa069e04e7f8faedd77cb19a938cd9"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/UI/macro-copilot-dashboard-polished/src/components/briefcase/BriefcasePlaceholder.tsx": {
+    "mtime": 1778982035.3035736,
+    "hash": "8041403a40ce70b265d0e9158d356c1d"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/UI/macro-copilot-dashboard-polished/src/components/catalogue/InspectionPanel.tsx": {
+    "mtime": 1777980748.628252,
+    "hash": "907f6a33ef2439616c9a4780c5b5275f"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/UI/macro-copilot-dashboard-polished/src/components/catalogue/WorkflowsCataloguePage.tsx": {
+    "mtime": 1777980748.6303606,
+    "hash": "041f04e171034880b518e80a99ac9f60"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/UI/macro-copilot-dashboard-polished/src/hooks/useWidgetLayout.ts": {
+    "mtime": 1778982035.33514,
+    "hash": "5d8479da23dc2be158cc202f89a0b45e"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/UI/macro-copilot-dashboard-polished/src/hooks/useWorkspacesList.ts": {
+    "mtime": 1778982035.33544,
+    "hash": "bcb1c982dacda6a2571a93c405ac0bc6"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/UI/macro-copilot-dashboard-polished/src/hooks/useRatesData.ts": {
+    "mtime": 1776561285.4550426,
+    "hash": "55d1d2d1aa9b8943fb93b50566986ae5"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/UI/macro-copilot-dashboard-polished/src/hooks/useWorkspaceSiblings.ts": {
+    "mtime": 1778982035.3353555,
+    "hash": "4cb3661b10ba1285f75c4463d4578513"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/UI/macro-copilot-dashboard-polished/src/hooks/useLibraryManifest.ts": {
+    "mtime": 1778982035.334965,
+    "hash": "8c7bd7230c984341fc5715bce371a412"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/UI/macro-copilot-dashboard-polished/src/hooks/useThreads.ts": {
+    "mtime": 1778982035.33506,
+    "hash": "0425cf7de0d69cc026b456e948b56894"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/UI/macro-copilot-dashboard-polished/src/hooks/useWorkspaceNotes.ts": {
+    "mtime": 1778982035.3352804,
+    "hash": "e2264a614d458f82b899b2ba8b827e24"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/UI/macro-copilot-dashboard-polished/src/hooks/useWorkflows.ts": {
+    "mtime": 1777980748.6366346,
+    "hash": "d7d04b9fd2795ca15bdc58a3b47446b0"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/UI/macro-copilot-dashboard-polished/src/hooks/useArtifactPayload.ts": {
+    "mtime": 1778982035.3345985,
+    "hash": "67b207a9eddeda2511ece9ff7f4754df"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/UI/macro-copilot-dashboard-polished/src/hooks/useCopilot.ts": {
+    "mtime": 1778982035.3348467,
+    "hash": "09e8f20c0fb088de9ec8b6f38a6438e5"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/UI/macro-copilot-dashboard-polished/src/hooks/useWorkspaceDetail.ts": {
+    "mtime": 1778982035.335211,
+    "hash": "24adf6a5ed1ec03d6c784c1c6cb0c3d9"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/UI/macro-copilot-dashboard-polished/src/lib/modelRegistry.ts": {
+    "mtime": 1778982035.335827,
+    "hash": "c89ced8b44de472eda2c6fdba4dc2d84"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/UI/macro-copilot-dashboard-polished/src/lib/toolNames.ts": {
+    "mtime": 1778982035.3359282,
+    "hash": "d84f3621fb921b387cd134a0e034adf5"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/UI/macro-copilot-dashboard-polished/src/lib/chart.ts": {
+    "mtime": 1776524002.5000427,
+    "hash": "3f5c716fc7ba24246023d585f8466f1f"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/UI/macro-copilot-dashboard-polished/src/services/libraryApi.ts": {
+    "mtime": 1778982035.3360095,
+    "hash": "51d29ee31db3ff658eebfee327e590ca"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/UI/macro-copilot-dashboard-polished/src/services/ratesApi.ts": {
+    "mtime": 1777222811.704669,
+    "hash": "c5bacf1e5d65aa637a31403b1f7dcf87"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/UI/macro-copilot-dashboard-polished/src/services/modelPresets.ts": {
+    "mtime": 1778070004.0008194,
+    "hash": "29944607c704a8254a2f3df2122ebb68"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/UI/macro-copilot-dashboard-polished/src/services/workspaceApi.ts": {
+    "mtime": 1778982035.3362992,
+    "hash": "d679b50f3a11fa1b8fe7d4259facd1b3"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/UI/macro-copilot-dashboard-polished/src/services/workflowsApi.ts": {
+    "mtime": 1777980748.6370413,
+    "hash": "b3900fbf221356a3f6438160763aa98c"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/database/schema.sql": {
+    "mtime": 1779308348.392289,
+    "hash": "4818b676ca42d98f838c97e12e41479c"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/database/database.py": {
+    "mtime": 1779405933.2428672,
+    "hash": "6be65a76fee2afb8dc71d49ed13356c4"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/database/migrations/2026-05-20_a3_b1_schema_sync.sql": {
+    "mtime": 1779308348.391063,
+    "hash": "c9bdc13e57c643a7be48a184a8449263"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/ingestion/metadata_history.py": {
+    "mtime": 1779260994.1844108,
+    "hash": "b79288df05f2225c5706baf26cdb0322"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/ingestion/ingest_parquet.py": {
+    "mtime": 1779402271.4574246,
+    "hash": "37278b717b23f3760c2c75b6d6bceda9"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/ingestion/otr_resolution.py": {
+    "mtime": 1779386432.1364837,
+    "hash": "0dc3a8723c7d80eb32a15171dd38b327"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/ingestion/event_calendar.py": {
+    "mtime": 1779392828.2602699,
+    "hash": "3551846c557185316e3518a02111936c"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/ingestion/hashing.py": {
+    "mtime": 1778982035.6254308,
+    "hash": "4d8a5dcd4fed505ce80cc7d91b99f3ff"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/docker/superset_config.py": {
+    "mtime": 1778982035.3421433,
+    "hash": "ae7a70af3c69ceb7d2d71dc633ae06f8"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/__init__.py": {
+    "mtime": 1776640905.6337028,
+    "hash": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/inflation_swaps/__init__.py": {
+    "mtime": 1779368975.3267863,
+    "hash": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/inflation_swaps/mcp_server.py": {
+    "mtime": 1779368975.3272214,
+    "hash": "18da3b7c447497e7581dff0d93094615"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/inflation_swaps/tools/__init__.py": {
+    "mtime": 1779368975.3273509,
+    "hash": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/inflation_swaps/tools/inflation_swap_rate_level/__init__.py": {
+    "mtime": 1779368975.3330088,
+    "hash": "aeb2840c0188e64ff1c80b819744a523"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/inflation_swaps/tools/inflation_swap_rate_level/schemas.py": {
+    "mtime": 1779368975.3339434,
+    "hash": "23b21720898d6dcab07e8da931b2db74"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/inflation_swaps/tools/inflation_swap_rate_level/compute.py": {
+    "mtime": 1779368975.3330824,
+    "hash": "7e36f3ed6f3e1c36ded808b9fdd9c009"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/inflation_swaps/tools/cross_market_inflation_swap_spread/__init__.py": {
+    "mtime": 1779368975.3275003,
+    "hash": "4e878db06b17099e350e3551de6e6f8e"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/inflation_swaps/tools/cross_market_inflation_swap_spread/schemas.py": {
+    "mtime": 1779368975.3292809,
+    "hash": "5d0ecde17a7e333cf1753fc44fc2e77d"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/inflation_swaps/tools/cross_market_inflation_swap_spread/compute.py": {
+    "mtime": 1779368975.3280118,
+    "hash": "18dbe65f3ba41bcfe70cb3b50e92b8dd"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/inflation_swaps/tools/swap_breakeven_basis_simple/__init__.py": {
+    "mtime": 1779368975.3343549,
+    "hash": "f88db1e9ebf9ad187db05ddfae657e28"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/inflation_swaps/tools/swap_breakeven_basis_simple/schemas.py": {
+    "mtime": 1779368975.3354423,
+    "hash": "bbd01577a52e6b3e0f58377389b3df14"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/inflation_swaps/tools/swap_breakeven_basis_simple/compute.py": {
+    "mtime": 1779368975.334681,
+    "hash": "a4abffc5cc86c380fec70c3ad31ba862"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/inflation_swaps/tools/inflation_swap_forward/__init__.py": {
+    "mtime": 1779368975.3321779,
+    "hash": "06942dfecb1d91977654fd7c42d93dcb"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/inflation_swaps/tools/inflation_swap_forward/schemas.py": {
+    "mtime": 1779368975.3328822,
+    "hash": "863cfc507601f8bf741194d9f1dd5d0b"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/inflation_swaps/tools/inflation_swap_forward/compute.py": {
+    "mtime": 1779368975.3322725,
+    "hash": "16cc9341be9abe41c72c24f6c2bc21f6"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/inflation_swaps/tools/schemas/__init__.py": {
+    "mtime": 1779368975.3341005,
+    "hash": "d2a5e4df739eea93cc37666fa4450339"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/inflation_swaps/tools/inflation_swap_curve_spread/__init__.py": {
+    "mtime": 1779368975.330797,
+    "hash": "3aafd643e1b17fea1eaeebc28b218e27"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/inflation_swaps/tools/inflation_swap_curve_spread/schemas.py": {
+    "mtime": 1779368975.3320518,
+    "hash": "fa6367f4ad23600730f9c0bd880baccf"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/inflation_swaps/tools/inflation_swap_curve_spread/compute.py": {
+    "mtime": 1779368975.3309267,
+    "hash": "f2b06928396bec0b796b2b2d71c3505e"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/inflation_swaps/tools/inflation_swap_butterfly/__init__.py": {
+    "mtime": 1779368975.329604,
+    "hash": "cac447fac2c6d62da6ca541dbd7fb703"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/inflation_swaps/tools/inflation_swap_butterfly/schemas.py": {
+    "mtime": 1779368975.3306215,
+    "hash": "8398ddde1710eff3f14e190f1aecd89d"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/inflation_swaps/tools/inflation_swap_butterfly/compute.py": {
+    "mtime": 1779368975.3296952,
+    "hash": "547e9eb6efee7d84bc1b70bb81bc18e6"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/inflation_indexed_bonds/__init__.py": {
+    "mtime": 1779368975.304499,
+    "hash": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/inflation_indexed_bonds/mcp_server.py": {
+    "mtime": 1779368975.3055172,
+    "hash": "05e6afcc83a1cc986880b869346b3640"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/inflation_indexed_bonds/tools/__init__.py": {
+    "mtime": 1779368975.3056636,
+    "hash": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/inflation_indexed_bonds/tools/breakeven_inflation_simple/__init__.py": {
+    "mtime": 1779368975.3117719,
+    "hash": "17e37644ced0d03064d7369acadd7752"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/inflation_indexed_bonds/tools/breakeven_inflation_simple/schemas.py": {
+    "mtime": 1779368975.3134007,
+    "hash": "95806c52ae32e4027bd115ec6d6bf8a7"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/inflation_indexed_bonds/tools/breakeven_inflation_simple/compute.py": {
+    "mtime": 1779368975.3119142,
+    "hash": "d1b3da9cdd0b049a320fa8c1c32a4dd3"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/inflation_indexed_bonds/tools/breakeven_curve_spread/__init__.py": {
+    "mtime": 1779368975.3089583,
+    "hash": "2fa2fb71025f12f7365018cafdfda2ab"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/inflation_indexed_bonds/tools/breakeven_curve_spread/schemas.py": {
+    "mtime": 1779368975.3106635,
+    "hash": "9acad25fc011860abc4e2499592863de"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/inflation_indexed_bonds/tools/breakeven_curve_spread/compute.py": {
+    "mtime": 1779368975.3095336,
+    "hash": "536c0f82b717da03d3e0e08c5d76538e"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/inflation_indexed_bonds/tools/real_yield_level/__init__.py": {
+    "mtime": 1779368975.324584,
+    "hash": "da841203edba55f1f0409f85dfd2df9e"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/inflation_indexed_bonds/tools/real_yield_level/schemas.py": {
+    "mtime": 1779368975.3261943,
+    "hash": "b6d65ec77ad5d93c5985845a16041837"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/inflation_indexed_bonds/tools/real_yield_level/compute.py": {
+    "mtime": 1779368975.3255954,
+    "hash": "3bb1fb08fa6c92e5428eda7be4fadc6c"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/inflation_indexed_bonds/tools/forward_breakeven_simple/__init__.py": {
+    "mtime": 1779368975.3172898,
+    "hash": "1510d5ea150f8081167344f5e514496e"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/inflation_indexed_bonds/tools/forward_breakeven_simple/schemas.py": {
+    "mtime": 1779368975.318136,
+    "hash": "456a3c2e54ced7387377a959c9b41fe3"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/inflation_indexed_bonds/tools/forward_breakeven_simple/compute.py": {
+    "mtime": 1779368975.3173795,
+    "hash": "6a2a91161982b328635aa28b275aa1a2"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/inflation_indexed_bonds/tools/schemas/__init__.py": {
+    "mtime": 1779368975.3266888,
+    "hash": "30eb41d32427dad59cf0e91f0b3d1da4"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/inflation_indexed_bonds/tools/breakeven_butterfly/__init__.py": {
+    "mtime": 1779368975.3060603,
+    "hash": "73181d288389bf9fad331408bb3380f0"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/inflation_indexed_bonds/tools/breakeven_butterfly/schemas.py": {
+    "mtime": 1779368975.3073027,
+    "hash": "0a5ca35d4cefb90b4d26095836960cc0"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/inflation_indexed_bonds/tools/breakeven_butterfly/compute.py": {
+    "mtime": 1779368975.3066473,
+    "hash": "b7686d9e0bb04cb0b385ec453a75bc8f"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/inflation_indexed_bonds/tools/cross_country_breakeven_spread_simple/__init__.py": {
+    "mtime": 1779368975.3137693,
+    "hash": "e0c1081fc4565b416d7548e21506e7cb"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/inflation_indexed_bonds/tools/cross_country_breakeven_spread_simple/schemas.py": {
+    "mtime": 1779368975.315305,
+    "hash": "914c0b1dcfbbc6bc780d68dca8edacfd"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/inflation_indexed_bonds/tools/cross_country_breakeven_spread_simple/compute.py": {
+    "mtime": 1779368975.3138623,
+    "hash": "d4e45b77164a73016880566825396594"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/inflation_indexed_bonds/tools/real_yield_butterfly/__init__.py": {
+    "mtime": 1779368975.3213327,
+    "hash": "3ca8807841483527f8d39019ff1afc79"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/inflation_indexed_bonds/tools/real_yield_butterfly/schemas.py": {
+    "mtime": 1779368975.3219674,
+    "hash": "4f3a02971321c4b6f1f7d42968d4132d"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/inflation_indexed_bonds/tools/real_yield_butterfly/compute.py": {
+    "mtime": 1779368975.3214698,
+    "hash": "bbbaffa6a7b12738fbc61e1858951aa5"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/inflation_indexed_bonds/tools/real_yield_curve_spread/__init__.py": {
+    "mtime": 1779368975.3223076,
+    "hash": "06960bb66d6ad2d1968130c36d1959e3"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/inflation_indexed_bonds/tools/real_yield_curve_spread/schemas.py": {
+    "mtime": 1779368975.3239381,
+    "hash": "4e91a93110d0c4bbb71c40beb4f3b694"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/inflation_indexed_bonds/tools/real_yield_curve_spread/compute.py": {
+    "mtime": 1779368975.32248,
+    "hash": "dcbc194b92e1c9e8e023e745a0c16f34"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/inflation_indexed_bonds/tools/cross_country_real_yield_spread_simple/__init__.py": {
+    "mtime": 1779368975.3160968,
+    "hash": "83807ee6a4acf3fed058925a2cc829ee"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/inflation_indexed_bonds/tools/cross_country_real_yield_spread_simple/schemas.py": {
+    "mtime": 1779368975.3171556,
+    "hash": "4653325db12414577749964ed3f71adb"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/inflation_indexed_bonds/tools/cross_country_real_yield_spread_simple/compute.py": {
+    "mtime": 1779368975.3162043,
+    "hash": "acfb97411da07ced0dd5413f8c2527a9"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/workflows/__init__.py": {
+    "mtime": 1779368975.335976,
+    "hash": "627a9877a0b4d12336fb852a7606b4de"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/workflows/cli.py": {
+    "mtime": 1778627721.4685886,
+    "hash": "08c70de42f67b5170a1af96bcbd889cf"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/workflows/_runner.py": {
+    "mtime": 1778982035.6367514,
+    "hash": "bdabec954d460f5b1e76c5d70892a9c0"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/workflows/mcp_server.py": {
+    "mtime": 1778982035.6374354,
+    "hash": "d7a5f7eaf6f3f10a0682e7f57917713c"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/workflows/event_study/__init__.py": {
+    "mtime": 1777931004.4689825,
+    "hash": "6c161720d40e82cd2fbb37029ba8dbaa"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/workflows/regime_conditioned_relationship/__init__.py": {
+    "mtime": 1777934667.593328,
+    "hash": "72d11b9cbc009789d326e2d89f9c312a"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/workflows/backtest/__init__.py": {
+    "mtime": 1778982035.6368499,
+    "hash": "01903bcd98ef50ceb06bff459c383d69"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/ois/__init__.py": {
+    "mtime": 1776717399.2463667,
+    "hash": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/ois/mcp_server.py": {
+    "mtime": 1778982035.6328568,
+    "hash": "915ea52c38bf6b735a147f2e20238f95"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/ois/tools/scanner.py": {
+    "mtime": 1776795500.7232366,
+    "hash": "bb8d1f0605f01795dbdde61306efa40b"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/ois/tools/__init__.py": {
+    "mtime": 1776717399.2471128,
+    "hash": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/ois/tools/financing_rate/__init__.py": {
+    "mtime": 1778982035.6329727,
+    "hash": "1cf8b72911ce1597cbcb76d460d0a4d2"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/ois/tools/financing_rate/schemas.py": {
+    "mtime": 1778982035.6332922,
+    "hash": "7a120c8c70dfdd92b381f75c6ee05e9d"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/ois/tools/financing_rate/compute.py": {
+    "mtime": 1778982035.6330934,
+    "hash": "a29afc1b2dbda3ebe4ea669977e77dca"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/ois/tools/rate_level/__init__.py": {
+    "mtime": 1777904026.7040527,
+    "hash": "9999ccf9d6d4251b5f8a9f4d5b7089a0"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/ois/tools/rate_level/schemas.py": {
+    "mtime": 1777904026.7054694,
+    "hash": "2ca014bd777ad95538889c8f052a3ed4"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/ois/tools/rate_level/compute.py": {
+    "mtime": 1777904026.7044904,
+    "hash": "0e7eb6e4f38413e3a418782520078761"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/ois/tools/schemas/scanner.py": {
+    "mtime": 1776795500.725847,
+    "hash": "c326264e01204a19347fb2cd8b21dfc9"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/ois/tools/schemas/__init__.py": {
+    "mtime": 1777924732.7697427,
+    "hash": "07dfa2cbc1d00c4f934333c6f8ccb321"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/ois/tools/cross_market_spread/__init__.py": {
+    "mtime": 1777904026.697519,
+    "hash": "51ffedffab083e7b05aebff2704f1dd7"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/ois/tools/cross_market_spread/schemas.py": {
+    "mtime": 1777904026.6995788,
+    "hash": "7693abab344feab561fd42e83c5e3b2c"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/ois/tools/cross_market_spread/compute.py": {
+    "mtime": 1777904026.6981986,
+    "hash": "136c3d91504bb6ff0a1ed6d52a28db43"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/ois/tools/forward_rate/__init__.py": {
+    "mtime": 1777904026.7016654,
+    "hash": "e3028ad528cc6854c6f417f1de3d0592"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/ois/tools/forward_rate/schemas.py": {
+    "mtime": 1777904026.7032483,
+    "hash": "beae62d8e09020f90dc505f0137e5053"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/ois/tools/forward_rate/compute.py": {
+    "mtime": 1777904026.7020516,
+    "hash": "a1a86f92c97b6648a042e7ec008debab"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/ois/tools/curve_spread/__init__.py": {
+    "mtime": 1777904026.7002015,
+    "hash": "b7e9b3ccec41618da0ad7c006242fadf"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/ois/tools/curve_spread/schemas.py": {
+    "mtime": 1777904026.701342,
+    "hash": "974acbc9c24b72cf78587e992c93e64c"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/ois/tools/curve_spread/compute.py": {
+    "mtime": 1777904026.700572,
+    "hash": "4bfa2a7eca3c076efaaf917feed18102"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/ois/tools/swap_spread/__init__.py": {
+    "mtime": 1777924732.7701619,
+    "hash": "ad7b6758d8f042416dc4e8d99c340ffb"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/ois/tools/swap_spread/schemas.py": {
+    "mtime": 1777939302.6785948,
+    "hash": "b0da5a8afd22e0c4240133d1937a19e5"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/ois/tools/swap_spread/compute.py": {
+    "mtime": 1777939302.677807,
+    "hash": "3a49c3209c3704f7ea1e4fd3b69e2aa8"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/ois/reference/__init__.py": {
+    "mtime": 1776795500.7198577,
+    "hash": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/ois/reference/calendar.py": {
+    "mtime": 1776797384.229778,
+    "hash": "5c181b266bf8ac7b13243659e604514f"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/storage/views/rates_instruments_view.sql": {
+    "mtime": 1775442993.20141,
+    "hash": "bed3d777495cc28b12e19ced88d8d329"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/storage/views/sovereign_curves_view.sql": {
+    "mtime": 1775443108.5164797,
+    "hash": "6e9ac32e92cd3bab9d65c8299a8b8d22"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/sovereign_bonds/__init__.py": {
+    "mtime": 1776640919.3381555,
+    "hash": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/sovereign_bonds/mcp_server.py": {
+    "mtime": 1778982035.6339831,
+    "hash": "d260ec7c37e201967bfb3810b7ec15f5"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/sovereign_bonds/tools/scanner.py": {
+    "mtime": 1776786447.1483858,
+    "hash": "5b45a58462952be3cb089482dce32e42"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/sovereign_bonds/tools/__init__.py": {
+    "mtime": 1776645009.9029717,
+    "hash": "4ab83ca5c1b89ecfb699366b6ea6ff30"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/sovereign_bonds/tools/butterfly/__init__.py": {
+    "mtime": 1777729284.593172,
+    "hash": "a91e1869db12afc21ca6560db87966e5"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/sovereign_bonds/tools/butterfly/schemas.py": {
+    "mtime": 1777904026.7072713,
+    "hash": "d030c0b099ee3535f04be8291ff6a956"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/sovereign_bonds/tools/butterfly/compute.py": {
+    "mtime": 1777904026.706852,
+    "hash": "db496b2aafe3d5d19eec5c309ac27adf"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/sovereign_bonds/tools/rolling_regression/__init__.py": {
+    "mtime": 1777733425.1975574,
+    "hash": "3a7b3cbe744e0bfd3acb4b843681da81"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/sovereign_bonds/tools/rolling_regression/schemas.py": {
+    "mtime": 1777734186.706861,
+    "hash": "21e57d4736ce52488e16a7d9986c02d6"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/sovereign_bonds/tools/rolling_regression/compute.py": {
+    "mtime": 1777734186.7034485,
+    "hash": "51d4b8f95ea7cf7ee1897e5e32097745"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/sovereign_bonds/tools/sovereign_yield_panel/__init__.py": {
+    "mtime": 1778982035.635276,
+    "hash": "26007e14ff53ab817132799b41dde7a9"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/sovereign_bonds/tools/sovereign_yield_panel/schemas.py": {
+    "mtime": 1778982035.6357553,
+    "hash": "635fe718cda575c671404da9387afaa1"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/sovereign_bonds/tools/sovereign_yield_panel/compute.py": {
+    "mtime": 1778982035.6354125,
+    "hash": "eebebbf6b42f7a1e7dfe29556b5399d7"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/sovereign_bonds/tools/breakeven_inflation/__init__.py": {
+    "mtime": 1778982035.634243,
+    "hash": "240c7c2e117fc94f855a0878bcf1adde"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/sovereign_bonds/tools/breakeven_inflation/schemas.py": {
+    "mtime": 1778982035.634733,
+    "hash": "ffe3462c2f893997bb5dbf873492e366"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/sovereign_bonds/tools/breakeven_inflation/compute.py": {
+    "mtime": 1778982035.634524,
+    "hash": "5314c031ff6029360124e67946ce417c"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/sovereign_bonds/tools/pca_yield_curve/__init__.py": {
+    "mtime": 1777765390.424666,
+    "hash": "f7b917930046a51b95a71814000a50c6"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/sovereign_bonds/tools/pca_yield_curve/schemas.py": {
+    "mtime": 1777775642.092952,
+    "hash": "05f83fb6e4cb6b33fc139c162bfecfd7"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/sovereign_bonds/tools/pca_yield_curve/compute.py": {
+    "mtime": 1777775642.0919225,
+    "hash": "574ead40e5ff60fc953c4cbf8b3bff1b"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/sovereign_bonds/tools/schemas/scanner.py": {
+    "mtime": 1776642138.029113,
+    "hash": "8135a8214616c46afa3feacc7bbf6270"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/sovereign_bonds/tools/schemas/__init__.py": {
+    "mtime": 1777673177.6245553,
+    "hash": "00dfa0687c75ff4455553766f71ee9ac"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/sovereign_bonds/tools/yield_change_attribution_pca/__init__.py": {
+    "mtime": 1777773682.8182669,
+    "hash": "1bcfa840c95180d4a5a23a40b59b3548"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/sovereign_bonds/tools/yield_change_attribution_pca/schemas.py": {
+    "mtime": 1777775642.096522,
+    "hash": "84e8e63b635edf23beb46f00538fec7a"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/sovereign_bonds/tools/yield_change_attribution_pca/compute.py": {
+    "mtime": 1777775642.0939474,
+    "hash": "d42498319faa367214bda694c0918770"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/sovereign_bonds/tools/cross_market_spread/__init__.py": {
+    "mtime": 1777729284.5959835,
+    "hash": "4423cee168a8cff9a51dba97cf376b10"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/sovereign_bonds/tools/cross_market_spread/schemas.py": {
+    "mtime": 1777904026.7084074,
+    "hash": "b3d7d0b7ea772c9fba53e746f2b3846d"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/sovereign_bonds/tools/cross_market_spread/compute.py": {
+    "mtime": 1777904026.7078514,
+    "hash": "3af8e07d419cb124689d4921e462719f"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/sovereign_bonds/tools/beta_adjusted_spread/__init__.py": {
+    "mtime": 1777738777.6437018,
+    "hash": "fdfa616e649bdd68ead55c35bf173969"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/sovereign_bonds/tools/beta_adjusted_spread/schemas.py": {
+    "mtime": 1777752440.4184775,
+    "hash": "a2e097e8658c23f6f946ae79bd26a631"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/sovereign_bonds/tools/beta_adjusted_spread/compute.py": {
+    "mtime": 1777738777.6441808,
+    "hash": "0075b1cb9c065a088b00d368d129d105"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/sovereign_bonds/tools/curve_move_classifier/__init__.py": {
+    "mtime": 1777645852.375267,
+    "hash": "7202f6ba4de940d74d5c5186aadce821"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/sovereign_bonds/tools/curve_move_classifier/schemas.py": {
+    "mtime": 1777904026.7089772,
+    "hash": "056a5e352582c95e85f0297723eef5a2"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/sovereign_bonds/tools/curve_move_classifier/compute.py": {
+    "mtime": 1777647884.5448987,
+    "hash": "08bcb74e85dae4f5433905ca9b7ab27a"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/sovereign_bonds/tools/curve_spread/__init__.py": {
+    "mtime": 1777593199.3374422,
+    "hash": "b81d2893551539925a002e3530cb8ab1"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/sovereign_bonds/tools/curve_spread/schemas.py": {
+    "mtime": 1777904026.710009,
+    "hash": "c2cc15347bef040bf41e05c7bb1d7e5a"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/sovereign_bonds/tools/curve_spread/compute.py": {
+    "mtime": 1777904026.7095544,
+    "hash": "de63022c05af1a956d86fe851cccbc88"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/sovereign_bonds/tools/zscore_custom/__init__.py": {
+    "mtime": 1777729284.6020868,
+    "hash": "ed0beeb6533db29549c4a99fc6623898"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/sovereign_bonds/tools/zscore_custom/schemas.py": {
+    "mtime": 1778982035.6364179,
+    "hash": "1575c12b8ea9a5a2c26c2a352fc89f92"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/sovereign_bonds/tools/zscore_custom/compute.py": {
+    "mtime": 1778982035.6362681,
+    "hash": "91e166debebc3416a0659cb75735bfad"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/sovereign_bonds/tools/half_life/__init__.py": {
+    "mtime": 1777765390.422749,
+    "hash": "ee3f7deebee5c4057825350c7079b679"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/sovereign_bonds/tools/half_life/schemas.py": {
+    "mtime": 1777765390.4237616,
+    "hash": "e87832d27de57d5bad4b4c709d678e58"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/sovereign_bonds/tools/half_life/compute.py": {
+    "mtime": 1777765390.4230647,
+    "hash": "838884db7362545df076a958c92e9c36"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/sovereign_bonds/tools/yield_levels/__init__.py": {
+    "mtime": 1777729284.599991,
+    "hash": "85fc4acbd94171d42b4b9d5b1b996eb7"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/sovereign_bonds/tools/yield_levels/schemas.py": {
+    "mtime": 1777904026.711442,
+    "hash": "6d73eb8cb838a182cb85edc59dea2f0f"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/sovereign_bonds/tools/yield_levels/compute.py": {
+    "mtime": 1777904026.7105892,
+    "hash": "a9b322f69a90e46a73e41947995722ec"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/test_real_yield_butterfly_compute.py": {
+    "mtime": 1779368975.3585207,
+    "hash": "fc897a6573488723ee6237061e8740d1"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/test_inflation_swap_forward_sql_validation.py": {
+    "mtime": 1779368975.3552544,
+    "hash": "ffcc889feb41676413d533304a934df3"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/test_domain_agent_parallel_tool_trace.py": {
+    "mtime": 1778982035.650135,
+    "hash": "fda82a881e39f5764ed6b1ce334008aa"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/test_series_arithmetic.py": {
+    "mtime": 1777904026.7500973,
+    "hash": "f921d9ca7ef73161880534f9e6854f3c"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/test_operator_construct_trades.py": {
+    "mtime": 1778982035.6511378,
+    "hash": "89e7f4e428fdcba49b7eea5cca0d740d"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/test_ois_rate_level_wiring.py": {
+    "mtime": 1777904026.7494566,
+    "hash": "3eb3759b439d2ac35726e89fce22f81b"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/test_breakeven_butterfly_compute.py": {
+    "mtime": 1779368975.340009,
+    "hash": "912224dd4d12a803853736d96b05787e"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/test_workflow_runner.py": {
+    "mtime": 1778627721.4771066,
+    "hash": "3e5f6347c6ce4a1d21787862beb19160"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/test_breakeven_inflation_sql_validation.py": {
+    "mtime": 1778982035.6496682,
+    "hash": "df3d2aab0469743ae871020a4aa1f4c3"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/test_operator_apply_mask.py": {
+    "mtime": 1777939302.6899188,
+    "hash": "f20d9c08f765f2bb4dbcef04f1207857"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/test_real_yield_butterfly_wiring.py": {
+    "mtime": 1779368975.3587332,
+    "hash": "4490159113872e6ecad188b6d34aace3"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/test_inflation_swap_rate_level_compute.py": {
+    "mtime": 1779368975.3568275,
+    "hash": "f61eda2a740fbd70eba82c132b72b5f7"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/conftest.py": {
+    "mtime": 1779368975.3380008,
+    "hash": "525544e427275f6cd5f246fd39209949"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/test_beta_adjusted_spread_compute.py": {
+    "mtime": 1777752440.4192622,
+    "hash": "466c6f4f45fb5930f5b914cb26dbc005"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/test_cross_market_spread_compute.py": {
+    "mtime": 1778070028.3776672,
+    "hash": "8e97275d613bbd434aa0794cb0fe4871"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/test_breakeven_inflation_simple_sql_validation.py": {
+    "mtime": 1779368975.3429425,
+    "hash": "0d7a11c2119211a9e440245c3b817041"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/test_ois_curve_spread_wiring.py": {
+    "mtime": 1777904026.7464948,
+    "hash": "2118d9c7aa9cfc9a41b7e5e9b0a62d8a"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/test_ois_forward_rate_sql_validation.py": {
+    "mtime": 1777904026.7479079,
+    "hash": "41cb4bc09cfea9148368f0445b30980c"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/test_operator_config.py": {
+    "mtime": 1777904026.7497334,
+    "hash": "56c6b59eadc5746e0321f5b3dec220a8"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/test_cross_market_inflation_swap_spread_sql_validation.py": {
+    "mtime": 1779368975.3497913,
+    "hash": "804f483cbf7ac85b4ae34e34b873a670"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/test_series_arithmetic_offset_propagation.py": {
+    "mtime": 1778982035.6519327,
+    "hash": "e246fa822fbff7b530ef9b5de4d8298a"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/test_real_yield_level_compute.py": {
+    "mtime": 1779368975.359305,
+    "hash": "0ea663bb854fc5ccfca6e45d40786eb2"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/test_forward_breakeven_simple_sql_validation.py": {
+    "mtime": 1779368975.3507564,
+    "hash": "9aaf25ada32158805b00022a0909dc6d"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/test_trades.py": {
+    "mtime": 1778982035.6521738,
+    "hash": "41d36e0287d90c9fc70f1f9546e00fe6"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/test_curve_move_classifier_compute.py": {
+    "mtime": 1777647884.5475903,
+    "hash": "05bdf0761c9ea9aa8a7534a5e97c03b4"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/test_breakeven_curve_spread_sql_validation.py": {
+    "mtime": 1779368975.3414996,
+    "hash": "2a63cbdf734ad3dcb25dfb467d856e78"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/test_ws_chat.py": {
+    "mtime": 1776614982.2585096,
+    "hash": "17c4dd1003e7e35ea0a9ffd086967800"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/test_ois_forward_rate_wiring.py": {
+    "mtime": 1777904026.7482002,
+    "hash": "43727a32400dbf67ee31f890154fe225"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/test_inflation_swap_rate_level_sql_validation.py": {
+    "mtime": 1779368975.3569674,
+    "hash": "a6e5a705c5c5b849921eb94b2f490789"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/test_swap_breakeven_basis_simple_compute.py": {
+    "mtime": 1779368975.3604336,
+    "hash": "677109951be79fd3e7bf3cce430f6193"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/test_real_yield_level_sql_validation.py": {
+    "mtime": 1779368975.3598053,
+    "hash": "2d9c0aed39eee4f370b3a2ae6e4da4e2"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/test_beta_adjusted_spread_wiring.py": {
+    "mtime": 1777738777.6483703,
+    "hash": "f3078d6db2c69e0ee08512d67f6388e1"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/test_real_yield_curve_spread_wiring.py": {
+    "mtime": 1779368975.359105,
+    "hash": "a6edb1e13377436f5d30b39041f584b6"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/test_multi_agent_backtest_gauntlet.py": {
+    "mtime": 1778982035.650846,
+    "hash": "57c7ca0b647fec4d04a08f036b4346df"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/test_curve_spread_wiring.py": {
+    "mtime": 1777904026.7422576,
+    "hash": "e35c1a614da69e3c787a4c30b6d09165"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/test_breakeven_inflation_simple_compute.py": {
+    "mtime": 1779368975.3420696,
+    "hash": "9346a58910d00cc5f64b3de9b6a3cfe6"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/test_real_yield_curve_spread_compute.py": {
+    "mtime": 1779368975.3588808,
+    "hash": "00951d8615f06e06c62c557422330895"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/test_operator_summarize_trades.py": {
+    "mtime": 1778982035.6513617,
+    "hash": "9fd7a95b422440b42e8b35e6cc71bc90"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/test_cross_country_real_yield_spread_simple_sql_validation.py": {
+    "mtime": 1779368975.347506,
+    "hash": "7a47591e10db45a2cc608705b26ac8c9"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/test_operator_evaluate_trades.py": {
+    "mtime": 1778982035.6512673,
+    "hash": "7e8d698a56d9b2d41ce6299652f2e11a"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/test_tool_config_lint.py": {
+    "mtime": 1777587865.5759766,
+    "hash": "c3d911f6262c123327653d4408d31e3e"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/test_r6_backend_changes.py": {
+    "mtime": 1778982035.6518474,
+    "hash": "a860f50379e89c06d0226d4def3eb77f"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/test_ois_forward_rate_compute.py": {
+    "mtime": 1777904026.7468772,
+    "hash": "8c723b2d946db5ec4dad502c6fb3833f"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/test_operator_rolling_regression.py": {
+    "mtime": 1777939302.6903713,
+    "hash": "62ca85aaad9e44c545d7cdbe65cc7c07"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/test_pr19_primitives_unit.py": {
+    "mtime": 1778982035.6514516,
+    "hash": "2e8a6bc8d88651acfc16a7031b8d78c0"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/test_bridge_reference_recipe.py": {
+    "mtime": 1777916762.182404,
+    "hash": "bb3cff8a659a0290f15f984ffadb016c"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/test_r5_backend_changes.py": {
+    "mtime": 1778982035.651567,
+    "hash": "ab3c8dee35d50f0e22e08cdbf0fc7e1f"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/test_domain_agent_system_message_invariants.py": {
+    "mtime": 1778982035.650327,
+    "hash": "547f50e764dbb9b2265ac3d998fcd8b0"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/test_breakeven_inflation_simple_wiring.py": {
+    "mtime": 1779368975.3447,
+    "hash": "9888415a7576b33081c794fc838b43bb"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/test_ois_cross_market_spread_wiring.py": {
+    "mtime": 1777904026.7451613,
+    "hash": "aa04edf35ab10ce0b85efd3af2101abf"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/test_curve_spread_sql_validation.py": {
+    "mtime": 1776788083.8162808,
+    "hash": "16b91acb1f29e49b44893796f5241811"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/test_inflation_swap_butterfly_wiring.py": {
+    "mtime": 1779368975.3520305,
+    "hash": "01e689ccd7f8817b1d2a2596d2328252"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/test_operator_select_from_series_set.py": {
+    "mtime": 1777939302.6911325,
+    "hash": "2ac6f29a3628700e62f61a6945bb690d"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/test_artifacts.py": {
+    "mtime": 1777905493.420369,
+    "hash": "9f59cdb1190375eb854c779a06dcaf24"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/test_zscore_custom_wiring.py": {
+    "mtime": 1777732165.3933716,
+    "hash": "ca17cf7a2b81188dce2df4c8d60f1412"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/test_cross_market_inflation_swap_spread_wiring.py": {
+    "mtime": 1779368975.350253,
+    "hash": "b74d0c3b233e2b5fc4f082af9e734208"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/test_swap_breakeven_basis_simple_wiring.py": {
+    "mtime": 1779368975.3609638,
+    "hash": "7d1cdefc076e78a55e51b92d0ea0a876"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/test_real_yield_butterfly_sql_validation.py": {
+    "mtime": 1779368975.3586347,
+    "hash": "9cf9ec176521eefc9785380f58aa4dc2"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/test_pca_yield_curve_compute.py": {
+    "mtime": 1777775642.0976562,
+    "hash": "6d68c80fd677bef22839a1a981f90c14"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/test_real_yield_curve_spread_sql_validation.py": {
+    "mtime": 1779368975.3589945,
+    "hash": "d36991aaa57a223ab7efc2b2cd07931a"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/test_forward_breakeven_simple_wiring.py": {
+    "mtime": 1779368975.3508816,
+    "hash": "9271cbc3643b98d9f631262328b416e8"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/test_inflation_swap_curve_spread_wiring.py": {
+    "mtime": 1779368975.3541346,
+    "hash": "008e197a45316d85427124a35e6f96b5"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/test_operator_summarize_series.py": {
+    "mtime": 1777939302.6914046,
+    "hash": "f302453696da532741582b2ad7752250"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/test_workflow_substrate.py": {
+    "mtime": 1778982035.6531076,
+    "hash": "f68bbdecd567d23a49759765a1edb8b8"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/test_inflation_swap_curve_spread_compute.py": {
+    "mtime": 1779368975.3525858,
+    "hash": "201385966182e486ee3b376edbf242b4"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/test_yield_levels_compute.py": {
+    "mtime": 1777904026.7520351,
+    "hash": "99e22a12c948a999fc14412dccc11efb"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/test_swap_spread_wiring.py": {
+    "mtime": 1777924732.7770767,
+    "hash": "0b70e7205dbd54d8ff37da738815e0af"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/test_inflation_swap_butterfly_compute.py": {
+    "mtime": 1779368975.3514414,
+    "hash": "8d77c54033b6760c52f3d1dec25685ce"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/test_breakeven_butterfly_wiring.py": {
+    "mtime": 1779368975.3408039,
+    "hash": "39ff87b531aad5b8c94640a0dc921c89"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/test_workflow_backtest_e2e.py": {
+    "mtime": 1778982035.652273,
+    "hash": "ffab40b426513cf965785fd61c2f1658"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/test_ois_rate_level_compute.py": {
+    "mtime": 1777904026.748593,
+    "hash": "9a9e2ef76975fd73525f235593704af4"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/test_zscore_custom_compute.py": {
+    "mtime": 1778982035.6533902,
+    "hash": "0ad452ad9bf513a766cabe8f59a524ed"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/test_curve_spread_parity.py": {
+    "mtime": 1777904026.741818,
+    "hash": "8877d3873c014dce0a6c19586626bd9f"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/test_pca_yield_curve_wiring.py": {
+    "mtime": 1777775642.098503,
+    "hash": "89c79fd5eb0ed4cf3c2468406ab71ee0"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/test_breakeven_curve_spread_compute.py": {
+    "mtime": 1779368975.3412664,
+    "hash": "f3d1aa3347a3572fb397a8a04687c7af"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/test_breakeven_butterfly_sql_validation.py": {
+    "mtime": 1779368975.3406532,
+    "hash": "3ed0d3959a343e0609feb531fdecda85"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/test_curve_spread_compute.py": {
+    "mtime": 1777904026.7408674,
+    "hash": "028e122f86edd7250d28a3fabf1f8edd"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/test_align_series.py": {
+    "mtime": 1779368975.3387437,
+    "hash": "1ccc9f37de12e772c85eb17bd24d44d7"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/test_breakeven_curve_spread_wiring.py": {
+    "mtime": 1779368975.341648,
+    "hash": "8f00b94b920d2f2722c6fcdae7eed976"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/test_conditional_aggregate.py": {
+    "mtime": 1777904026.7379835,
+    "hash": "3ad02ae83636d9e3ff0ae60077fbe259"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/test_financing_rate_sql_validation.py": {
+    "mtime": 1778982035.6507561,
+    "hash": "22b7cc3b17273f532d75543ed75dd9b6"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/test_inflation_swap_rate_level_wiring.py": {
+    "mtime": 1779368975.357696,
+    "hash": "bb2eac7914bf9ee50e1cc90f377d76bf"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/test_threshold_events.py": {
+    "mtime": 1777904026.7510648,
+    "hash": "36cf35a4f7c78650a7346b8117556c1b"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/test_workspace_handoff_completeness.py": {
+    "mtime": 1778982035.6532173,
+    "hash": "c1c862e57d8d0e2145e964bcea56213e"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/test_orchestrator_domains.py": {
+    "mtime": 1779368975.358415,
+    "hash": "0412933aba5c126888d361ca7e56d688"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/test_curve_move_classifier_sql_validation.py": {
+    "mtime": 1777647884.5483794,
+    "hash": "d4273032ae9346a485db3df2aa669fbc"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/test_butterfly_compute.py": {
+    "mtime": 1777904026.7359476,
+    "hash": "18b89a13e427c7eedcce78287ed43068"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/test_cross_country_breakeven_spread_simple_wiring.py": {
+    "mtime": 1779368975.3468058,
+    "hash": "5e4ecb0377fac43f233667c955950209"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/test_butterfly_wiring.py": {
+    "mtime": 1777904026.7375486,
+    "hash": "ad0d65db90f53c5f71584fe0edb4161e"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/test_ois_curve_spread_sql_validation.py": {
+    "mtime": 1776817981.9312544,
+    "hash": "916b24bb02fb642e1653440ca8db56d0"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/test_cross_market_inflation_swap_spread_compute.py": {
+    "mtime": 1779368975.3482847,
+    "hash": "2d9236fa4e637bc51a3d7c70412c57fb"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/test_cross_country_breakeven_spread_simple_sql_validation.py": {
+    "mtime": 1779368975.3466477,
+    "hash": "418db820bfbc27963b931a4547b6dd06"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/test_sovereign_yield_panel_sql_validation.py": {
+    "mtime": 1778982035.6520555,
+    "hash": "ca72f354ae164cece9036368fe2ff3b0"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/test_workflow_event_study.py": {
+    "mtime": 1779368975.3614233,
+    "hash": "6e998c3c8b52416b8745f6718382ccb1"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/test_real_yield_level_wiring.py": {
+    "mtime": 1779368975.359949,
+    "hash": "40055e9eb1a8baafb407413dc3c8f451"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/test_yield_change_attribution_pca_compute.py": {
+    "mtime": 1777775642.0996444,
+    "hash": "841f9222b58008be35e6b05ddca9f68e"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/test_artifact_store_event_offset_encoding.py": {
+    "mtime": 1778982035.646735,
+    "hash": "ea2e908c22fb560423257df727fc16a4"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/test_yield_levels_sql_validation.py": {
+    "mtime": 1776788083.8621256,
+    "hash": "01fe5aa5d9b203b043f2c92cf425668d"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/test_workflow_router.py": {
+    "mtime": 1778627721.4761245,
+    "hash": "c03d591e7e13dccc9bde107df21d0785"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/test_yield_levels_wiring.py": {
+    "mtime": 1777904026.7528102,
+    "hash": "e65b918e2ca8e0b3db2a424340a13d25"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/test_bridge_pipeline_smoke.py": {
+    "mtime": 1777917521.4057999,
+    "hash": "3bd7c716b9e41399ed03b678731f42b8"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/test_inflation_swap_butterfly_sql_validation.py": {
+    "mtime": 1779368975.3515718,
+    "hash": "2f8e28e4b144c52abc1fb26f5a392760"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/test_cross_market_sql_validation.py": {
+    "mtime": 1776788083.9026575,
+    "hash": "79626fe200ceda9037302d23873caed7"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/test_cross_country_breakeven_spread_simple_compute.py": {
+    "mtime": 1779368975.3452287,
+    "hash": "d09ebc77c72a3bc45e3203e5afc78efc"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/test_workflow_backtest_synthetic.py": {
+    "mtime": 1778982035.6524796,
+    "hash": "9b689790498ac2aee89d55d28cdd6c57"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/test_adapter_from_time_series.py": {
+    "mtime": 1777917521.4042647,
+    "hash": "babb1d8a853dbf5c6d9ecba3f96a8cb2"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/test_workflow_backtest_parity.py": {
+    "mtime": 1778982035.6523871,
+    "hash": "69eb1ed840fe93b15948f4109ca35b41"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/test_ois_curve_spread_compute.py": {
+    "mtime": 1777904026.745556,
+    "hash": "fee65afbea1910a915c2d3ae4fe65948"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/test_half_life_compute.py": {
+    "mtime": 1777765390.4292533,
+    "hash": "7e0580c642b75718b2058f0cde80a5ea"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/test_swap_breakeven_basis_simple_sql_validation.py": {
+    "mtime": 1779368975.360556,
+    "hash": "0d719f06bbb2181168f2953d99d6e4d8"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/test_cross_market_spread_wiring.py": {
+    "mtime": 1777904026.740033,
+    "hash": "324ed0853b55d3213c706b7f06899183"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/test_inflation_swap_curve_spread_sql_validation.py": {
+    "mtime": 1779368975.3535924,
+    "hash": "c46e8c689dad437e902be4655a3a4ace"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/test_rolling_regression_wiring.py": {
+    "mtime": 1777733425.2023258,
+    "hash": "6c29f725fd23346fa0a944a8bf90a1fa"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/test_butterfly_sql_validation.py": {
+    "mtime": 1776788083.9402537,
+    "hash": "0d08ab60ed4aaa2eaf102084c51c3382"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/test_tool_config.py": {
+    "mtime": 1777645852.3828492,
+    "hash": "9586ddceab750c77c019f954460c40f5"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/test_multi_agent_prompt_gauntlet.py": {
+    "mtime": 1777647884.550386,
+    "hash": "1e951e2869b5c0b8b11b326432cb797d"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/test_ois_cross_market_spread_sql_validation.py": {
+    "mtime": 1777904026.744662,
+    "hash": "ea0a5c0d3d312a50b94f6475b93a44f3"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/test_swap_spread_sql_validation.py": {
+    "mtime": 1777925901.7716854,
+    "hash": "cda8dc4735e6ab8cfd15a9928335af2b"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/test_inflation_swap_forward_wiring.py": {
+    "mtime": 1779368975.3557506,
+    "hash": "7bd16e81169bf0f5eb6433e008b1be70"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/test_half_life_wiring.py": {
+    "mtime": 1777765390.430275,
+    "hash": "5a08b7619d98fe8bd9ed6b72a70e3644"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/test_cross_country_real_yield_spread_simple_wiring.py": {
+    "mtime": 1779368975.3478835,
+    "hash": "36ad18d9df024031b7e71433ea810f6f"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/test_forward_breakeven_simple_compute.py": {
+    "mtime": 1779368975.3506374,
+    "hash": "0ec4de115b07342a87541bc7a778cdd5"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/test_swap_spread_compute.py": {
+    "mtime": 1777939302.6918905,
+    "hash": "69151a056714c7baa7a26536e2c27e3d"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/test_workflow_regime_conditioned_relationship.py": {
+    "mtime": 1777941863.9492178,
+    "hash": "14a1a660670f253a3893f585f3591448"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/test_inflation_swap_forward_compute.py": {
+    "mtime": 1779368975.3549068,
+    "hash": "4a6b21cae215ce94f2f605b771f6780c"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/test_scanner_sql_validation.py": {
+    "mtime": 1776788084.0163686,
+    "hash": "2d6899634e2992c44e5c07f7b53439c9"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/test_mcp_nested_wrapper_smoke.py": {
+    "mtime": 1777734186.7081318,
+    "hash": "7f5e6de65ee942236772d11c4a771e9f"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/test_ois_cross_market_spread_compute.py": {
+    "mtime": 1777904026.744266,
+    "hash": "c86045bcfd35db742e527c5ac6a5de16"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/sql_validation_common.py": {
+    "mtime": 1776792332.2456298,
+    "hash": "2adc992fbbe7b9d81984c9c3e3fb6e85"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/test_cross_country_real_yield_spread_simple_compute.py": {
+    "mtime": 1779368975.3469458,
+    "hash": "96093ddf038630bcf9f867599f91f4fe"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/test_spreads_primitives.py": {
+    "mtime": 1777588970.3722792,
+    "hash": "7f456af3bc09286ae42223f64a2cbce1"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/_workflow_synthetic_fetchers.py": {
+    "mtime": 1778627721.4721367,
+    "hash": "48ccc63f2744599a6f40c48d4a66f9f0"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/test_curve_move_classifier_wiring.py": {
+    "mtime": 1777652179.0361614,
+    "hash": "3fd5074b25078d91101d34150c2e132d"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/test_yield_change_attribution_pca_wiring.py": {
+    "mtime": 1777773682.8251255,
+    "hash": "ab582a40dff1a3eaf802406a4c104307"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/test_workflow_template_system.py": {
+    "mtime": 1777941863.9502354,
+    "hash": "3a4fb4c514dd24e64b6fcb6b7dc44b5e"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/test_rolling_regression_compute.py": {
+    "mtime": 1777734186.7088637,
+    "hash": "862b9a0892dce3ff7b2b02791d75de45"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/test_event_windows.py": {
+    "mtime": 1777904026.7433662,
+    "hash": "c695c576fefce6a7fbfb66ce4d3e7233"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/integration/test_phase0_demo.py": {
+    "mtime": 1778982035.6440775,
+    "hash": "c3fdf3bceeb1a4539fec06fbf1093613"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/integration/test_routing_layer_sees_recent_context.py": {
+    "mtime": 1778982035.6443782,
+    "hash": "05f9beb3def96cc398a0e1c141fa0320"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/integration/test_phase1_demo.py": {
+    "mtime": 1778982035.6442356,
+    "hash": "c405721384f1f06448067c103076fa80"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/integration/test_workspace_replay.py": {
+    "mtime": 1778982035.6447728,
+    "hash": "1ee0240d8b167307f833103ae7d3f315"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/integration/test_workspace_persist_from_workflow.py": {
+    "mtime": 1778982035.6446671,
+    "hash": "159feeecf9f2020ecfc2b8c31105ff91"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/integration/test_domain_agent_multi_turn_system_message_safety.py": {
+    "mtime": 1778982035.643465,
+    "hash": "cd420e69a68f828506169ab8edd7480d"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/integration/test_migration_framework.py": {
+    "mtime": 1778982035.6435738,
+    "hash": "fb5eab0e33b21561557eb508f49f8f11"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/integration/test_workspace_fork_endpoint.py": {
+    "mtime": 1778982035.6445029,
+    "hash": "a69cd23bc938d097d951c1550105138d"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/integration/test_performance_baseline.py": {
+    "mtime": 1778982035.6436825,
+    "hash": "d6a5185289a81da7c00128acb4a256dd"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/state/test_methodology_pinning.py": {
+    "mtime": 1778982035.645358,
+    "hash": "52b6bfa2c3892aa1115036da06dfaa62"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/state/test_reference_resolver.py": {
+    "mtime": 1778982035.6460674,
+    "hash": "e94ac5bc2bd38bebac426dc1962efb3e"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/state/test_artifact_store.py": {
+    "mtime": 1778982035.6449475,
+    "hash": "90b46d19e9479597a42455c0c8769d9a"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/state/test_wirp_link_backfill.py": {
+    "mtime": 1779406051.8155484,
+    "hash": "4a16910d6d2a09986153c72dd2213740"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/state/test_methodology_versions.py": {
+    "mtime": 1778982035.64548,
+    "hash": "57ba2fc75356a43ad0369ab884949c2b"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/state/test_postgres_checkpointer.py": {
+    "mtime": 1778982035.6458788,
+    "hash": "8598dd94d4ef0660c4a03184f6270024"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/state/test_turn_state_machine.py": {
+    "mtime": 1778982035.6464605,
+    "hash": "262f319feb2442a1d0f00ec5a09a229e"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/state/test_event_calendar_substrate.py": {
+    "mtime": 1779406016.8023024,
+    "hash": "84e817469f9c26557b48cbf1e27c51f1"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/state/test_cash_bond_substrate.py": {
+    "mtime": 1779308348.4923596,
+    "hash": "1723172990760ff514eea8c821752cad"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/state/test_event_calendar_extraction.py": {
+    "mtime": 1779403424.7824728,
+    "hash": "446a696156f74db8945d3f730e088bb3"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/state/test_workspace_repo.py": {
+    "mtime": 1778982035.6466427,
+    "hash": "b30d40ef68783e0727243839f0fd9ec4"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/state/test_otr_resolution_planner.py": {
+    "mtime": 1779386481.3416963,
+    "hash": "5f78615501073302552cb3b79081f5df"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/state/test_migrations.py": {
+    "mtime": 1778982035.6455688,
+    "hash": "b68f79e8fff797f110a8d41b10421f7c"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/state/test_tool_config_round_trip.py": {
+    "mtime": 1778982035.6462586,
+    "hash": "ebba8a7f9bcec224691bb7629d2a27ba"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/state/test_recent_conversation_context.py": {
+    "mtime": 1778982035.645969,
+    "hash": "a51d1e846e39b8fecc0a22edcd3b25ca"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/state/test_event_calendar_ingestion.py": {
+    "mtime": 1779402531.2640061,
+    "hash": "627d086de006260a678022eafe1ad67a"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/state/test_otr_resolver_extraction.py": {
+    "mtime": 1779386505.7982612,
+    "hash": "232b2e38bf060f938b21d58f13ea7e25"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/state/test_metadata_history_ingestion.py": {
+    "mtime": 1779216618.1774929,
+    "hash": "0943ae27b585cb1f2d9a8e8ba06e071b"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/state/test_hash_stability.py": {
+    "mtime": 1778982035.6452653,
+    "hash": "c66e073c61d8ed95823b27e5d3fa31f6"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/state/test_multi_turn_reference.py": {
+    "mtime": 1778982035.6456943,
+    "hash": "5031709e18906e14972020e63c1acaf3"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/state/test_wirp_extraction.py": {
+    "mtime": 1779409634.7662547,
+    "hash": "82dc1d11e85743a2c60930135d0bb2a8"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/state/test_metadata_history_extraction.py": {
+    "mtime": 1779229521.1662352,
+    "hash": "503c4e457b42ba0521f5530b076d2d10"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/state/test_extractor_dataframe_agnostic.py": {
+    "mtime": 1779374996.007851,
+    "hash": "e52797c4842e1b4b43e9c0c28664bbe3"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/state/test_working_set.py": {
+    "mtime": 1778982035.646545,
+    "hash": "9536c06c642bf45ae3909bb468bba283"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/state/test_session_restart.py": {
+    "mtime": 1778982035.6461768,
+    "hash": "2735a6482523ba404b58b064e3aa042b"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/state/test_wirp_universe_renderer.py": {
+    "mtime": 1779408693.7709732,
+    "hash": "671ea4eeb23399ff8d6d1a385d4cd38c"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/state/test_object_storage.py": {
+    "mtime": 1778982035.645789,
+    "hash": "fbdb7d98c66e85cc7af9fd3a7147b8c0"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/state/test_dag_repo.py": {
+    "mtime": 1778982035.64517,
+    "hash": "676a2265aa02b2f9d7348bf02c3897bb"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/state/test_otr_resolution_ingestion.py": {
+    "mtime": 1779385220.1227822,
+    "hash": "09f03ee5540e428927ed581ce9521de3"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/state/test_cache.py": {
+    "mtime": 1778982035.645055,
+    "hash": "c18728db245389a49ee9c9b1450456cb"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/state/test_transactional_ingestion.py": {
+    "mtime": 1779316659.9247274,
+    "hash": "2090f452fff8c83e0a2acd95e74de526"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/fixtures/curve_spread_v1/_capture.py": {
+    "mtime": 1777594352.59353,
+    "hash": "86ef5fd0a3ca778493b634104cb99885"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/utils/render_effective_universe.py": {
+    "mtime": 1779386463.1947122,
+    "hash": "af0c618243e27593b46f622183830f13"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/utils/historical_extractor.py": {
+    "mtime": 1779407982.4973304,
+    "hash": "6b96c88ae9b994f725535e21c6eb08b9"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/utils/backfill_wirp_links.py": {
+    "mtime": 1779405959.1839182,
+    "hash": "3c3099749e50d4fe4c824277909204eb"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/utils/push_playbooks.py": {
+    "mtime": 1779406589.934294,
+    "hash": "61ed0c8298844b81c339ae9570b5062e"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/utils/incremental_extractor.py": {
+    "mtime": 1779409617.1987648,
+    "hash": "fe5c4b9453c6f8961527c8a1d33c3518"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/utils/render_wirp_universe.py": {
+    "mtime": 1779406575.627054,
+    "hash": "f36087757c8d3551ea4f7c8ae2f30db5"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/shared/__init__.py": {
+    "mtime": 1776640875.072866,
+    "hash": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/shared/backtest_tips_5y_audit.sql": {
+    "mtime": 1778982035.6387987,
+    "hash": "c1e2d3c864227ffc01a66e8a7f0498af"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/shared/artifacts/units.py": {
+    "mtime": 1777904026.714979,
+    "hash": "cc2dd895e5debd9747fb175e583df006"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/shared/artifacts/missingness.py": {
+    "mtime": 1777904026.7141986,
+    "hash": "9e95e05a99090e35d80bbf629b4b34ce"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/shared/artifacts/__init__.py": {
+    "mtime": 1777905493.4177094,
+    "hash": "1987592a526f5a02067adad4e10e72ac"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/shared/artifacts/types.py": {
+    "mtime": 1777904026.7145612,
+    "hash": "151b6aea82ee67d4342f592b1803daff"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/shared/artifacts/trades.py": {
+    "mtime": 1778982035.6386414,
+    "hash": "df79df45da5502f21598086c17f299c0"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/shared/artifacts/lineage.py": {
+    "mtime": 1778982035.638435,
+    "hash": "705cd766c952ed4f702ec9b143675d51"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/shared/artifacts/adapters/__init__.py": {
+    "mtime": 1777907618.658477,
+    "hash": "18737cc0c8de05fd7f3a36a8bb6657a5"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/shared/artifacts/adapters/from_raw_dataframe.py": {
+    "mtime": 1777904026.7128541,
+    "hash": "9affe5861086cbcf737f9ac1e13e25c6"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/shared/artifacts/adapters/from_time_series.py": {
+    "mtime": 1778982035.638278,
+    "hash": "2809fb0ea8ee39f239e88e9931b7daa8"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/shared/operators/__init__.py": {
+    "mtime": 1777904026.7162788,
+    "hash": "bfacf67a323210ae86c51c78a50154f5"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/shared/operators/rolling_regression/operator.py": {
+    "mtime": 1777939302.6848264,
+    "hash": "69c949d26688f1b1e74511d91e0ef481"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/shared/operators/rolling_regression/__init__.py": {
+    "mtime": 1777939302.6835592,
+    "hash": "dae5b70ef92ca8ebe049374ceb9df21e"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/shared/operators/rolling_regression/schemas.py": {
+    "mtime": 1777939302.6850922,
+    "hash": "7122ee6a56b43377afd90c3556dd9dec"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/shared/operators/conditional_aggregate/operator.py": {
+    "mtime": 1777904026.7224927,
+    "hash": "9743a7dcb90fc0f75538acec24f065ce"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/shared/operators/conditional_aggregate/__init__.py": {
+    "mtime": 1777904026.7212884,
+    "hash": "deb6d40a6bf476b261360f1d16744659"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/shared/operators/conditional_aggregate/schemas.py": {
+    "mtime": 1777904026.7227902,
+    "hash": "e3c46ea4c5f78616626d282ff7adb9e2"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/shared/operators/construct_trades/operator.py": {
+    "mtime": 1778982035.6393688,
+    "hash": "c3e072ca74b61e42a8d0407e32485d38"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/shared/operators/construct_trades/__init__.py": {
+    "mtime": 1778982035.639172,
+    "hash": "d9f86436fe93dd4c30f96c06759499d2"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/shared/operators/construct_trades/schemas.py": {
+    "mtime": 1778982035.6394606,
+    "hash": "0276cd4b76e871a0cc68dfe577f99eee"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/shared/operators/summarize_trades/operator.py": {
+    "mtime": 1778982035.6412895,
+    "hash": "329f3ebdbafe712ce6861eb340844125"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/shared/operators/summarize_trades/__init__.py": {
+    "mtime": 1778982035.6410823,
+    "hash": "b306e544f86b1f96985940e2abe8a076"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/shared/operators/summarize_trades/schemas.py": {
+    "mtime": 1778982035.6413636,
+    "hash": "04c7a186ebc5d4729373b86614640241"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/shared/operators/threshold_events/operator.py": {
+    "mtime": 1777904026.7286417,
+    "hash": "7eb7e76a8f9fd83b4e555218aad66846"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/shared/operators/threshold_events/__init__.py": {
+    "mtime": 1777904026.7276847,
+    "hash": "ff64e36baf7db681786f5aa2c2eebfb8"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/shared/operators/threshold_events/schemas.py": {
+    "mtime": 1777904026.7292845,
+    "hash": "20b3280eefab789c5a11896173e90e30"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/shared/operators/align_series/operator.py": {
+    "mtime": 1777942856.6323485,
+    "hash": "e02652a04fc03651f447235d082f0ab9"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/shared/operators/align_series/__init__.py": {
+    "mtime": 1777904026.7165399,
+    "hash": "91333d78ae4ef0e957cc0bda3a6b5978"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/shared/operators/align_series/schemas.py": {
+    "mtime": 1777942856.6335568,
+    "hash": "17296a9e964629e9867931f93a6e9b15"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/shared/operators/series_arithmetic/operator.py": {
+    "mtime": 1778982035.6409721,
+    "hash": "c49a16a51eb2e0d4cc4ef5ef02f1fc68"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/shared/operators/series_arithmetic/__init__.py": {
+    "mtime": 1777904026.7258515,
+    "hash": "afe4e8786167a530f08a828da9002ed6"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/shared/operators/series_arithmetic/schemas.py": {
+    "mtime": 1777904026.7273285,
+    "hash": "88a2ddce6aaae6482af6ec408f28f6ed"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/shared/operators/summarize_series/operator.py": {
+    "mtime": 1777939302.687698,
+    "hash": "9a550b64fc5d36e2c6b8d7afca076ce2"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/shared/operators/summarize_series/__init__.py": {
+    "mtime": 1777939302.687174,
+    "hash": "18385274af5a7a3b6bdc6b6b622e5dfa"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/shared/operators/summarize_series/schemas.py": {
+    "mtime": 1777939302.6879513,
+    "hash": "af5284aaf80278b7801c88b6e574c98d"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/shared/operators/select_from_series_set/operator.py": {
+    "mtime": 1777939302.6863203,
+    "hash": "a3cfc2d4ff56c5ad09cc270c301e63e7"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/shared/operators/select_from_series_set/__init__.py": {
+    "mtime": 1777939302.6855316,
+    "hash": "a23cf3710d900d430af30ba607e433a9"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/shared/operators/select_from_series_set/schemas.py": {
+    "mtime": 1777939302.686723,
+    "hash": "de93cc607d73cc82b56725ea84a9ca01"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/shared/operators/evaluate_trades/operator.py": {
+    "mtime": 1778982035.640241,
+    "hash": "103c1cecdf54f272a3d5e35edf9a6579"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/shared/operators/evaluate_trades/__init__.py": {
+    "mtime": 1778982035.6395688,
+    "hash": "ec89bb6be65b14842f8a5b25d281abd2"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/shared/operators/evaluate_trades/schemas.py": {
+    "mtime": 1778982035.6406195,
+    "hash": "2c75de04a6052118b338d92233ba4f48"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/shared/operators/apply_mask/operator.py": {
+    "mtime": 1777939302.6830013,
+    "hash": "098e4978e056b3f84e80724cd354e307"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/shared/operators/apply_mask/__init__.py": {
+    "mtime": 1777939302.681987,
+    "hash": "8465f9ecf33a915ade1601ca850c707d"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/shared/operators/apply_mask/schemas.py": {
+    "mtime": 1777939302.6832552,
+    "hash": "f7d6b88a2749f2188c63e851c439d3b9"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/shared/operators/event_windows/operator.py": {
+    "mtime": 1777904026.7242706,
+    "hash": "3aead61a4fdd533fac0fcb1b1e23eb89"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/shared/operators/event_windows/__init__.py": {
+    "mtime": 1777904026.723468,
+    "hash": "e408904b5547153d86ec724ffd97a2ae"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/shared/operators/event_windows/schemas.py": {
+    "mtime": 1777904026.7252474,
+    "hash": "a905d3196114d727f0086e54ec5f4c8f"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/shared/config/__init__.py": {
+    "mtime": 1777587865.5734766,
+    "hash": "63d69339cd6f641c9f18bbcd9334512c"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/shared/config/operator_config.py": {
+    "mtime": 1778982035.6389415,
+    "hash": "ae2e40b7d69d11177986b77408714e60"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/shared/config/tool_config.py": {
+    "mtime": 1778982035.6390722,
+    "hash": "c1784b93018675e66c63981cb131f38a"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/shared/config/lint.py": {
+    "mtime": 1777928741.0647283,
+    "hash": "59b5a9db91e080a7df7398d3d5050317"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/shared/schemas/time_series.py": {
+    "mtime": 1777766929.9582045,
+    "hash": "722abcf60b62f272ab122e0088e77140"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/shared/schemas/__init__.py": {
+    "mtime": 1777766933.7612798,
+    "hash": "4b92b97fb1eb484325971984194bfb17"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/shared/workflow/registry.py": {
+    "mtime": 1778982035.6416447,
+    "hash": "522d0df4823e7c160ea3750b61e8b77a"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/shared/workflow/template_loader.py": {
+    "mtime": 1777929662.3095336,
+    "hash": "ea2f8fc56ca762276b5b10a610acd347"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/shared/workflow/__init__.py": {
+    "mtime": 1777941863.9473326,
+    "hash": "c8378722b4af8203f0ef797a59f2b013"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/shared/workflow/types.py": {
+    "mtime": 1777927975.1440268,
+    "hash": "a58ff36aa151b113c8d9322728bf5e90"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/shared/workflow/result.py": {
+    "mtime": 1777926706.3900738,
+    "hash": "e590dfdd9855aaca833524c5267394c2"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/shared/workflow/validate.py": {
+    "mtime": 1778982035.642208,
+    "hash": "1ad293c5b7809d2829fffbbaaedbfa3d"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/shared/workflow/template_card.py": {
+    "mtime": 1777931004.471127,
+    "hash": "8a64b477ff82496901d93ffefd878b16"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/shared/workflow/template.py": {
+    "mtime": 1778982035.6420355,
+    "hash": "bd500b9d6a1370fcf92cadc963359931"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/shared/workflow/template_registry.py": {
+    "mtime": 1777928827.2276251,
+    "hash": "01e1c19304f7279d63b051f0cd7a2f54"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/shared/workflow/executor.py": {
+    "mtime": 1778982035.6415005,
+    "hash": "38ca91d679ab59b2ed8922527aab8cdf"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/shared/analytics/curve_bootstrap.py": {
+    "mtime": 1776809210.3406096,
+    "hash": "39c58096dde6d1a7db18b6d457c8552a"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/shared/analytics/regression.py": {
+    "mtime": 1777733425.1999485,
+    "hash": "c9f4d2c63a2f8ca818c573178e870e4f"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/shared/analytics/spreads.py": {
+    "mtime": 1777588970.371505,
+    "hash": "b75c6c17a79b57cbe8f841e827c357a0"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/shared/analytics/curve_move.py": {
+    "mtime": 1777645852.3778424,
+    "hash": "4fb7557fa1a19a88b441231fc60a520a"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/shared/analytics/panel_assembly.py": {
+    "mtime": 1778982035.638095,
+    "hash": "850e1d123815c401ec9593e0d5c29845"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/shared/analytics/__init__.py": {
+    "mtime": 1776640881.7243805,
+    "hash": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/shared/analytics/rates_fetch.py": {
+    "mtime": 1779368975.3367722,
+    "hash": "ecc9120f286cae1126d6c17095c2f303"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/shared/analytics/stats.py": {
+    "mtime": 1777765390.42841,
+    "hash": "ecac8e69798f5ad394137b69bd4c3360"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/shared/analytics/levels.py": {
+    "mtime": 1777729284.6044295,
+    "hash": "46f4d693de6dd44b66dfb872dac84563"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/shared/analytics/financing.py": {
+    "mtime": 1778982035.6379747,
+    "hash": "58dc73a13f401c849f22c9dad9d3de30"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/state/object_storage.py": {
+    "mtime": 1778982035.6429665,
+    "hash": "c0ad921b2d67f2205c87224917de8fe9"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/state/gc.py": {
+    "mtime": 1778982035.642765,
+    "hash": "78ce7a20c6a7c3e471db544d8db34caa"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/state/cache.py": {
+    "mtime": 1778982035.6425698,
+    "hash": "09746cb07660fbd2a31f0ee1b94afb0d"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/state/__init__.py": {
+    "mtime": 1778982035.6423032,
+    "hash": "c1367cb94e9465b98df89995628b1d65"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/state/workspace_repo.py": {
+    "mtime": 1778982035.643263,
+    "hash": "6c92247390a80ee6057f08997defcca7"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/state/methodology_versions.py": {
+    "mtime": 1778982035.6428564,
+    "hash": "ef965d8359e142387cb468dc0fdca853"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/state/dag_repo.py": {
+    "mtime": 1778982035.6426704,
+    "hash": "659537f2285762a633f6041d97070dc2"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/state/schemas.py": {
+    "mtime": 1778982035.6430597,
+    "hash": "66052eca3c8f1a6f20c96829d821101c"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/state/artifact_store.py": {
+    "mtime": 1778982035.6424387,
+    "hash": "4dfc55d3411faef658bc655c7d49b501"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/state/working_set.py": {
+    "mtime": 1778982035.643159,
+    "hash": "4cb19fcf85b026801b1992577bbdee57"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/scripts/a4_canada_asw_probe.py": {
+    "mtime": 1779376062.2380383,
+    "hash": "8c2e41d5980c66afad335df54963dcee"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/scripts/oracle_workflow_q1_q7.py": {
+    "mtime": 1778002450.8892882,
+    "hash": "4723976f33a0b4bcf80a3603ab02f751"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/scripts/sovereign_bonds_realbond_bloomberg_check.py": {
+    "mtime": 1779308348.4864776,
+    "hash": "b36b2f68505d38e9819f6f67a1d0f760"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/scripts/wirp_coverage_check.py": {
+    "mtime": 1779407793.9622777,
+    "hash": "74aa1e01cec8a27bcdcc77f1cb2a5580"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/scripts/a4_duration_field_probe.py": {
+    "mtime": 1779373626.670396,
+    "hash": "b542579dda65b302cf33f90cbcc48216"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/scripts/inflation_references_bloomberg_check.py": {
+    "mtime": 1779308348.4838326,
+    "hash": "3554b7dc5f14644ad692f3a4fb1b5c00"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/scripts/workflow_audit.sql": {
+    "mtime": 1779417329.4439752,
+    "hash": "e7602a774ab8ec1eeb6d3b2b9bfb6799"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/scripts/a4_ofr_resolver_probe.py": {
+    "mtime": 1779380355.8258433,
+    "hash": "c5fe02a286162b15ab8f99190c40966c"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/scripts/futures_metadata_history_check.py": {
+    "mtime": 1779221640.6685927,
+    "hash": "f06075942dd8b536915878129421e6de"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/scripts/backtest_tips_5y_audit.sql": {
+    "mtime": 1778982035.6378562,
+    "hash": "c1e2d3c864227ffc01a66e8a7f0498af"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/scripts/event_data_bloomberg_check.py": {
+    "mtime": 1779400347.2197316,
+    "hash": "ab962161a3456c80a800698f20e1f5bf"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/scripts/sovereign_bonds_risk_bloomberg_check.py": {
+    "mtime": 1779308348.4896495,
+    "hash": "6bd537491234fbfca647ea2acca34e93"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/api/server.py": {
+    "mtime": 1778982035.341227,
+    "hash": "445eef5c85bc4c019b88070aada7d4ae"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/api/__init__.py": {
+    "mtime": 1776549457.9035716,
+    "hash": "b89420068e2313805bbc54a4ad0ee1ee"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/api/dependencies.py": {
+    "mtime": 1778982035.3389804,
+    "hash": "ce0e1c3660e4df0f0848d0297b80b750"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/api/routes/__init__.py": {
+    "mtime": 1776549503.7794719,
+    "hash": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/api/routes/chat.py": {
+    "mtime": 1778982035.3400507,
+    "hash": "e2b3e3c4b203748443b805c2cdd0728e"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/api/routes/_replay_helpers.py": {
+    "mtime": 1778982035.3398025,
+    "hash": "ec0e51f588bf3aa7d46ba2d1ad987b46"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/api/routes/artifacts.py": {
+    "mtime": 1778982035.3398929,
+    "hash": "4275ce83e1f08cec7f194e066af41182"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/api/routes/workspace.py": {
+    "mtime": 1778982035.3410292,
+    "hash": "309e75bfb5f5b8bef11f988846e20acc"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/api/routes/rates/cards.py": {
+    "mtime": 1777729284.5874124,
+    "hash": "937c93e66613e332f0a72b91afe3dbe6"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/api/routes/rates/__init__.py": {
+    "mtime": 1776645070.91618,
+    "hash": "79c412272265bbaf9018e974caaecd3d"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/api/routes/rates/detail.py": {
+    "mtime": 1777767098.4104433,
+    "hash": "90825022a8c1597ee92d34a34bdbe8af"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/api/routes/workflows/execute.py": {
+    "mtime": 1778627721.4626427,
+    "hash": "2e8373c48d3652de6d2bb68182db6187"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/api/routes/workflows/__init__.py": {
+    "mtime": 1777980748.638139,
+    "hash": "2a2ea0a8d86def8e9e00eee82181e4c6"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/api/routes/workflows/catalogue.py": {
+    "mtime": 1778627721.4619648,
+    "hash": "7ce4f1f55b8cb938c120d613590bb0e6"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/api/routes/library/manifest.py": {
+    "mtime": 1778982035.3405554,
+    "hash": "c6499377ba7173405a8f37574c688b6d"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/api/routes/library/__init__.py": {
+    "mtime": 1778982035.340442,
+    "hash": "2d37bb99dcfa903b8191d1a71654e2c5"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tmp/automation/primitive_automation/parse_codex_reviewer_log.py": {
+    "mtime": 1778982062.5097735,
+    "hash": "d643f53d054a688374899b07d7e2371b"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/orchestrator/override_classifier.py": {
+    "mtime": 1778982035.631567,
+    "hash": "87cd8929a5b979f170b3834587149980"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/orchestrator/config.py": {
+    "mtime": 1779368975.3008716,
+    "hash": "95056e424412ffce73fff78f36c60885"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/orchestrator/supervisor.py": {
+    "mtime": 1776775077.9122183,
+    "hash": "ab53444ab4a1543110cd9326e7a9b4ac"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/orchestrator/domain_agent.py": {
+    "mtime": 1778982035.6307027,
+    "hash": "58a6f6dcd998e20d816edb57d0bb09e6"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/orchestrator/events.py": {
+    "mtime": 1778982035.6313882,
+    "hash": "a41dde12a2dab67b183e219d8a899a13"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/orchestrator/graph.py": {
+    "mtime": 1776783821.6687605,
+    "hash": "a260511e0b9b5a89b0838de7b8fd8d08"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/orchestrator/session.py": {
+    "mtime": 1779368975.3040273,
+    "hash": "0cbdc9a1e286cc6c6a2e50ec47c429a5"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/orchestrator/workflow_router.py": {
+    "mtime": 1778627721.4649358,
+    "hash": "72e73faf65de9d43666b1c3ceb568038"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/orchestrator/prompts.py": {
+    "mtime": 1779368975.3022287,
+    "hash": "d0f4142a282ed2a9568ae15b2966b12a"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/orchestrator/supervisor_persistence.py": {
+    "mtime": 1778982035.6324606,
+    "hash": "0c81da578570cf06688788a99b74d682"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/orchestrator/contracts.py": {
+    "mtime": 1779368975.3013027,
+    "hash": "cf0efacc85336ae1a163e646f196b389"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/orchestrator/reference_resolver.py": {
+    "mtime": 1778982035.6318858,
+    "hash": "e363e0999d83c6830633ee3491b31231"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/orchestrator/workflow_contracts.py": {
+    "mtime": 1777946044.2229996,
+    "hash": "64c7270e6b0d103e1103cab53de387b6"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/orchestrator/workflow_prompts.py": {
+    "mtime": 1778982035.632619,
+    "hash": "acf7d9b19de0295a71ffe8b263af1928"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/orchestrator/state.py": {
+    "mtime": 1778982035.6323242,
+    "hash": "6ffbe231ee50adb0459ce04fa25384d4"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/environment.yml": {
+    "mtime": 1778982035.4178963,
+    "hash": "aa3d04a57ba5e3c06455756780c72a1f"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/WORKFLOW_GAUNTLET.md": {
+    "mtime": 1778592732.7953446,
+    "hash": "3543d6b5af905dac10e61731b0878d45"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/docker-compose.yml": {
+    "mtime": 1779409986.1539989,
+    "hash": "d5f3c2407c48b47a6f46369dcfa47709"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/AGENTS.md": {
+    "mtime": 1778982035.2972221,
+    "hash": "da79aa9343cd2b362206f03762160abc"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/CLAUDE.md": {
+    "mtime": 1778982035.2973595,
+    "hash": "da79aa9343cd2b362206f03762160abc"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/UI/macro-copilot-dashboard-polished/index.html": {
+    "mtime": 1776523998.1563327,
+    "hash": "75106e3589691d5a0fd926e5399fe93c"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/UI/macro-copilot-dashboard-polished/README.md": {
+    "mtime": 1778672711.2784317,
+    "hash": "05e878401906002c0da8e185f21bb740"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/UI/macro-copilot-dashboard-polished/docs/BUILD_QA_CHECKLIST.md": {
+    "mtime": 1778982035.298423,
+    "hash": "a90cb001d522ef6e96cd428f568cd090"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/inflation_swaps/tools/inflation_swap_rate_level/config.yaml": {
+    "mtime": 1779368975.3338547,
+    "hash": "132d98c217c6bdc63528276b10cd1be3"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/inflation_swaps/tools/cross_market_inflation_swap_spread/config.yaml": {
+    "mtime": 1779368975.3284323,
+    "hash": "5d1c7ac50d174d5e6674e3843a8e6f0d"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/inflation_swaps/tools/swap_breakeven_basis_simple/config.yaml": {
+    "mtime": 1779368975.3353224,
+    "hash": "932e8b0fbd21e1376ea0fef0ec72f398"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/inflation_swaps/tools/inflation_swap_forward/config.yaml": {
+    "mtime": 1779368975.3327909,
+    "hash": "6ba81650d9cecc76145e8ca1642f0983"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/inflation_swaps/tools/inflation_swap_curve_spread/config.yaml": {
+    "mtime": 1779368975.3313336,
+    "hash": "ec6b95ce207b1914f9a7bc74cabc0b3c"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/inflation_swaps/tools/inflation_swap_butterfly/config.yaml": {
+    "mtime": 1779368975.3301265,
+    "hash": "83543e19aa5f80a92158b9ffcba6d7b7"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/inflation_indexed_bonds/tools/breakeven_inflation_simple/config.yaml": {
+    "mtime": 1779368975.312861,
+    "hash": "8dd8b375384b45cb4aaa05d3e9ba0d30"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/inflation_indexed_bonds/tools/breakeven_curve_spread/config.yaml": {
+    "mtime": 1779368975.3101745,
+    "hash": "06425fe7137ac0bf6c2ef97557b2f04d"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/inflation_indexed_bonds/tools/real_yield_level/config.yaml": {
+    "mtime": 1779368975.3260832,
+    "hash": "64a6208fa6309662c67410f46fe5a357"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/inflation_indexed_bonds/tools/forward_breakeven_simple/config.yaml": {
+    "mtime": 1779368975.3180263,
+    "hash": "2b3ccc2652b3301d7394402c6fcbb4d0"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/inflation_indexed_bonds/tools/breakeven_butterfly/config.yaml": {
+    "mtime": 1779368975.3069854,
+    "hash": "23529174b59aa7920366f67ce34c8619"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/inflation_indexed_bonds/tools/cross_country_breakeven_spread_simple/config.yaml": {
+    "mtime": 1779368975.3140287,
+    "hash": "8e8d9604344ac17547d288550682d4a1"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/inflation_indexed_bonds/tools/real_yield_butterfly/config.yaml": {
+    "mtime": 1779368975.3217337,
+    "hash": "e025596b8348535de22805e4435020cc"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/inflation_indexed_bonds/tools/real_yield_curve_spread/config.yaml": {
+    "mtime": 1779368975.322959,
+    "hash": "2e36a338d85170b2cff0de33f090eb1f"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/inflation_indexed_bonds/tools/cross_country_real_yield_spread_simple/config.yaml": {
+    "mtime": 1779368975.317028,
+    "hash": "91a99e25cb88a9b681775cc0c719574d"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/workflows/event_study/template.yaml": {
+    "mtime": 1777942856.6303086,
+    "hash": "636c5805f53a232f72db0de4d3f62952"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/workflows/regime_conditioned_relationship/template.yaml": {
+    "mtime": 1777942856.6309047,
+    "hash": "3d3d10f68f5bf801956d120b1c38c2c5"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/workflows/backtest/template.yaml": {
+    "mtime": 1778982035.637107,
+    "hash": "9cc5cb4b6b7aaf1546246058a3c89216"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/playbooks/ois.yml": {
+    "mtime": 1776730178.5678523,
+    "hash": "d799c8ace2ae9e9178f6abbc5803cbcf"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/playbooks/wirp.yml": {
+    "mtime": 1779408657.7653143,
+    "hash": "fbd7c079b39b6ff5f00dda753346f07c"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/playbooks/inflation_indexed_bonds.yml": {
+    "mtime": 1777248142.9449403,
+    "hash": "0de2e4efd27ab690c1cdba0f7533268d"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/playbooks/economic_releases.yml": {
+    "mtime": 1779403661.072886,
+    "hash": "923a2f5746e71f28f6d8ffd26740a6d6"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/playbooks/bond_futures.yml": {
+    "mtime": 1779229521.298597,
+    "hash": "0afcd2b5c2ab3bca04503d8555878928"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/playbooks/sovereign_bonds.yml": {
+    "mtime": 1779308348.4801257,
+    "hash": "52cade960b3b7a5196f62722aa9134df"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/playbooks/central_bank_meetings.yml": {
+    "mtime": 1779403674.0405357,
+    "hash": "cb088684c1dd81f580734e4900e6450b"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/playbooks/inflation_references.yml": {
+    "mtime": 1779308348.4793108,
+    "hash": "33c52784cb955dafdca51eb873f5179d"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/playbooks/policy_futures.yml": {
+    "mtime": 1779229521.2990491,
+    "hash": "8011a8ad0ffa62509b4513a107b5d637"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/playbooks/inflation_swaps.yml": {
+    "mtime": 1776182514.8971202,
+    "hash": "dfd9f9704e550b0a99cbe5f9f952206d"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/playbooks/sovereign_cash_bonds.yml": {
+    "mtime": 1779385215.041608,
+    "hash": "f1f5d7038b56f052745e8b2f494ab428"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/ois/tools/financing_rate/config.yaml": {
+    "mtime": 1778982035.6332011,
+    "hash": "a3a35b5dd5e99cb9e7fcfde91962fcda"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/ois/tools/rate_level/config.yaml": {
+    "mtime": 1777904026.7050688,
+    "hash": "750d4a3c32e7fdb310e0eda3940cdead"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/ois/tools/cross_market_spread/config.yaml": {
+    "mtime": 1777904026.6991923,
+    "hash": "0b8afd0c79fd7f07e7306674f57644c0"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/ois/tools/forward_rate/config.yaml": {
+    "mtime": 1778982035.6336496,
+    "hash": "d0bc0f2a4a7d1616f330cb86b71ad837"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/ois/tools/curve_spread/config.yaml": {
+    "mtime": 1777904026.7010744,
+    "hash": "09e0c904c3a1c1659efbdc869f3dc41d"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/ois/tools/swap_spread/config.yaml": {
+    "mtime": 1778982035.633816,
+    "hash": "6f70e8be310cf467bf577ed18af2eaf8"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/ois/reference/meetings.yml": {
+    "mtime": 1776797384.2302892,
+    "hash": "dc96d87b6e39174608aacf95355cb99d"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/sovereign_bonds/tools/butterfly/config.yaml": {
+    "mtime": 1777729284.594255,
+    "hash": "c71ee9b5f7e62f0a8013223ddd5af5da"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/sovereign_bonds/tools/rolling_regression/config.yaml": {
+    "mtime": 1777734186.7059476,
+    "hash": "2916a9d5a599fd71ece0196d243ad150"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/sovereign_bonds/tools/sovereign_yield_panel/config.yaml": {
+    "mtime": 1778982035.6356592,
+    "hash": "cca3b5800da262d8c88e3f5a8242c6f0"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/sovereign_bonds/tools/breakeven_inflation/config.yaml": {
+    "mtime": 1778982035.6346252,
+    "hash": "a18f32690e1fabc03cabf877b97c37eb"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/sovereign_bonds/tools/pca_yield_curve/config.yaml": {
+    "mtime": 1777767512.5988286,
+    "hash": "bee68bf9e9028ca7c105a52832129c8a"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/sovereign_bonds/tools/yield_change_attribution_pca/config.yaml": {
+    "mtime": 1777775642.0954576,
+    "hash": "814cd84a997cb0d21a089a454a6a0b88"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/sovereign_bonds/tools/cross_market_spread/config.yaml": {
+    "mtime": 1777729284.5967724,
+    "hash": "0368bcd36a51b81b5a81ab279991e37f"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/sovereign_bonds/tools/beta_adjusted_spread/config.yaml": {
+    "mtime": 1777752440.416793,
+    "hash": "9d419c4cdd1dc7df58c0535cf2edc954"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/sovereign_bonds/tools/curve_move_classifier/config.yaml": {
+    "mtime": 1777729284.5981243,
+    "hash": "abb90e13d1f05547c11e3f7e4a67b94d"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/sovereign_bonds/tools/curve_spread/config.yaml": {
+    "mtime": 1777729284.5989244,
+    "hash": "18a15585ae986e1bcec1f1e7e948a8fc"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/sovereign_bonds/tools/zscore_custom/config.yaml": {
+    "mtime": 1777729284.603087,
+    "hash": "2483743dc4749afb8aeac282e2d2c36b"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/sovereign_bonds/tools/half_life/config.yaml": {
+    "mtime": 1777765390.4231722,
+    "hash": "daa6ab5d2dcf4d1c0ab383d264d0dcca"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/rates_agent/sovereign_bonds/tools/yield_levels/config.yaml": {
+    "mtime": 1777904026.7111201,
+    "hash": "2c5794196f71f72d3ccc062fdb9b900e"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tests/fixtures/curve_spread_v1/README.md": {
+    "mtime": 1777585800.683406,
+    "hash": "e86d8b947802aee5870d75bd21dd3664"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/utils/temp_rendered/wirp.yml": {
+    "mtime": 1779409755.7337475,
+    "hash": "4be52efb3f743a2e47a6f0bfa34ba3c3"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/utils/temp_rendered/sovereign_cash_bonds.yml": {
+    "mtime": 1779409754.527424,
+    "hash": "2998c219a29b37b138fee30728e845f8"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/shared/operators/rolling_regression/config.yaml": {
+    "mtime": 1777939302.6841657,
+    "hash": "c5888692bea8e902d4b6d2dd19b9b0a1"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/shared/operators/conditional_aggregate/config.yaml": {
+    "mtime": 1777904026.7220812,
+    "hash": "53194fccfa22483d71dbcd0ca7924ccc"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/shared/operators/construct_trades/config.yaml": {
+    "mtime": 1778982035.6392517,
+    "hash": "b63430bef5ff0c535aa7eb8e97266052"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/shared/operators/summarize_trades/config.yaml": {
+    "mtime": 1778982035.6411605,
+    "hash": "f7fb38d578804ddd68b6970577f4525e"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/shared/operators/threshold_events/config.yaml": {
+    "mtime": 1777904026.7281044,
+    "hash": "cee3f285ba98209c1c7a9cc306041981"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/shared/operators/align_series/config.yaml": {
+    "mtime": 1777904026.7168002,
+    "hash": "6d135b24e950e9d96519555d3e1df882"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/shared/operators/series_arithmetic/config.yaml": {
+    "mtime": 1777904026.7261875,
+    "hash": "a6acc4b505ecd8b3ebc1dd0a68ca8619"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/shared/operators/summarize_series/config.yaml": {
+    "mtime": 1777939302.6874442,
+    "hash": "5c2c07a4386487188c859d48706db87e"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/shared/operators/select_from_series_set/config.yaml": {
+    "mtime": 1777939302.685785,
+    "hash": "c8cb05060d5f9f66cc5f20349075a93a"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/shared/operators/evaluate_trades/config.yaml": {
+    "mtime": 1778982035.639851,
+    "hash": "cb42b726cca373ffe706ab9f755a40e1"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/shared/operators/apply_mask/config.yaml": {
+    "mtime": 1777939302.682244,
+    "hash": "e605905118a1117ac6aa62f7097c3d9f"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/shared/operators/event_windows/config.yaml": {
+    "mtime": 1777904026.7238703,
+    "hash": "d02bc2b14dd242c8b5d76468ca6cafba"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/graphify-out/converted/rates_playbook_planning_manifest_784d2d10.md": {
+    "mtime": 1779417389.9552243,
+    "hash": "411f509e99c9fd44c55add78551d2ad0"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/docs/problems.md": {
+    "mtime": 1776374343.8135002,
+    "hash": "6368806a9d2d9f6b4b2a6db8cf39154a"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/docs/gameplan.md": {
+    "mtime": 1775867876.4275177,
+    "hash": "9f39908f299cd9c2f0b8977c348c2485"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/docs/common_commands.md": {
+    "mtime": 1779206962.1787865,
+    "hash": "b5be26de4a54d526813a6a9fece20485"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/docs/technical_debt.md": {
+    "mtime": 1779401477.9822228,
+    "hash": "7dc39da7dc9cf338b0dada5a7c3bb850"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/docs/core_principles.md": {
+    "mtime": 1776813015.3737729,
+    "hash": "7125128de54b3a3bd8f118c56a684773"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/docs/product_ideas.md": {
+    "mtime": 1777600356.9980595,
+    "hash": "0b0764a63d8ea44e40c6c84f0505ea4c"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/docs/architecture/methodology_sources.md": {
+    "mtime": 1779368975.2949865,
+    "hash": "566196024e5f2a5d6b79244653b665f4"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/docs/architecture/replay.md": {
+    "mtime": 1778982035.4126487,
+    "hash": "4a5cdc842d89214af80fa3f316109d5e"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/docs/architecture/tool_architecture.md": {
+    "mtime": 1777916762.1811824,
+    "hash": "b6e913e6c276fdd588939b83008de692"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/docs/architecture/state.md": {
+    "mtime": 1778982035.4139473,
+    "hash": "9d572b064c50f85cb637e128e23ef439"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/docs/architecture/backtest.md": {
+    "mtime": 1778982035.4113424,
+    "hash": "46e642fbfa05433cca19b4c016f9e021"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/docs/architecture/operator_architecture.md": {
+    "mtime": 1777925901.7679331,
+    "hash": "c6df513addae84fc3332ab58f1fb0a9f"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/docs/architecture/workflow_architecture.md": {
+    "mtime": 1777925901.7680883,
+    "hash": "d654c1555ad6db344d0783762b5c572b"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/docs/architecture/state_schema.md": {
+    "mtime": 1778982035.4141023,
+    "hash": "1771c94b2278568511a8df40e1ff5eb5"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/docs/architecture/bridge.md": {
+    "mtime": 1777916762.1802676,
+    "hash": "184bf01edcbb8723ded5803bbceac743"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/docs/architecture/build_workspace_qa.md": {
+    "mtime": 1778982035.4125392,
+    "hash": "66217ef334527df43f268a898ab4967a"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/docs_revamped/README.md": {
+    "mtime": 1779068110.581804,
+    "hash": "5ad8baac6d7def27b35217986ba87b89"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/docs_revamped/03_standards/typed_boundary_discipline.md": {
+    "mtime": 1779067758.225971,
+    "hash": "14dc952ba2397cb31077504f36b248ee"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/docs_revamped/03_standards/hash_determinism.md": {
+    "mtime": 1779067974.6119924,
+    "hash": "a0f333df7fd7bdbe143deec9bf366f69"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/docs_revamped/03_standards/error_handling.md": {
+    "mtime": 1779067808.3094735,
+    "hash": "986583d42623921ec18ff7412d214694"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/docs_revamped/03_standards/closed_family_discipline.md": {
+    "mtime": 1779068028.7675037,
+    "hash": "bd244e4ad6572d565ccef96f3c9e61d6"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/docs_revamped/03_standards/code_review_checklist.md": {
+    "mtime": 1779068101.6835563,
+    "hash": "4fae02a1c5db4260198cfc7036f28032"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/docs_revamped/03_standards/file_and_folder_layout.md": {
+    "mtime": 1779067715.7471817,
+    "hash": "0167958feb9b6c9162cb24239c9a2a26"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/docs_revamped/03_standards/README.md": {
+    "mtime": 1779067608.3130915,
+    "hash": "ada42ea953fd11171d62c0410ab7ae8e"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/docs_revamped/03_standards/test_patterns.md": {
+    "mtime": 1779067855.406848,
+    "hash": "533d5f532ad70669b36726f999eb70e4"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/docs_revamped/03_standards/methodology_disclosure.md": {
+    "mtime": 1779067921.9555664,
+    "hash": "456cf607adc42610c0c5f49cb4da4604"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/docs_revamped/03_standards/naming_conventions.md": {
+    "mtime": 1779067655.2132337,
+    "hash": "4c8a6b0f1fef9841e798d249a436dd75"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/docs_revamped/01_architecture/00_internal_architecture.md": {
+    "mtime": 1779025698.034514,
+    "hash": "caf4cf4eead7a58a3efc5e5a98b3d369"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/docs_revamped/01_architecture/01_external_architecture.md": {
+    "mtime": 1779025706.5166268,
+    "hash": "3ffb2d559edbd09fd08336bdb251c2ef"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/docs_revamped/00_thesis/00_what_we_build.md": {
+    "mtime": 1779025733.2283657,
+    "hash": "4ad49f45117ac9a16ca9e0859d32c593"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/docs_revamped/00_thesis/02_ai_agent_development_contract.md": {
+    "mtime": 1779026040.0438576,
+    "hash": "e173a830462d4a06978f4b001c6f680e"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/docs_revamped/00_thesis/01_non_negotiables.md": {
+    "mtime": 1779025886.8085272,
+    "hash": "6bbfe5bcade1c8fed62126a49be1420d"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/docs_revamped/05_decisions/0004-event-calendar-substrate.md": {
+    "mtime": 1779308348.396436,
+    "hash": "d907f8748b1d8ddda094484fac5ae193"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/docs_revamped/05_decisions/0005-cash-bond-playbook-universe.md": {
+    "mtime": 1779308348.39729,
+    "hash": "47313f2cf3ee5462018324d6a70c9ef7"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/docs_revamped/05_decisions/0006-inflation-domain-agents.md": {
+    "mtime": 1779368975.2997842,
+    "hash": "aa7efd21069af5f2a44be9dc689fb87b"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/docs_revamped/05_decisions/0009-wirp-time-series.md": {
+    "mtime": 1779409998.3377128,
+    "hash": "313a5b582f82799c30f78145f79c5b5a"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/docs_revamped/05_decisions/0002-playbook-metadata-history-section.md": {
+    "mtime": 1779216618.1715431,
+    "hash": "2ada4da6708bbad52d52b296564c7e82"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/docs_revamped/05_decisions/0003-cash-bond-substrate.md": {
+    "mtime": 1779308348.3958817,
+    "hash": "90dbe00f14f8897e5d64d8ff885b4ee1"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/docs_revamped/05_decisions/0008-event-playbook-contract.md": {
+    "mtime": 1779403313.4099512,
+    "hash": "d8147f08e1eaa7ddfdf8077ca0f0d8bc"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/docs_revamped/05_decisions/0001-instrument-metadata-history.md": {
+    "mtime": 1779206207.882519,
+    "hash": "bff5521da1310021313233ead0cac943"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/docs_revamped/05_decisions/0007-otr-resolver.md": {
+    "mtime": 1779385272.233242,
+    "hash": "cfff734293fe14f94e042351236c719d"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/docs_revamped/02_components/workflow_template/runbook.md": {
+    "mtime": 1779060934.023676,
+    "hash": "f822564ab945e500b418a08810723ec0"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/docs_revamped/02_components/workflow_template/README.md": {
+    "mtime": 1779060958.0793326,
+    "hash": "1d9145a7492a77200e1a896d25438f97"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/docs_revamped/02_components/playbook/runbook.md": {
+    "mtime": 1779308348.3950815,
+    "hash": "be2433591456412731dfa2dda8e17441"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/docs_revamped/02_components/playbook/README.md": {
+    "mtime": 1779308348.3941395,
+    "hash": "d06834352e7ac2e7608fd19f389d85b3"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/docs_revamped/02_components/primitive/runbook.md": {
+    "mtime": 1779022776.9665446,
+    "hash": "828e6005b91364c382850b9dc4ec12cc"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/docs_revamped/02_components/primitive/README.md": {
+    "mtime": 1779022744.7654164,
+    "hash": "284756f11883051fcf7292d8b4d7b950"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/docs_revamped/02_components/artifact/runbook.md": {
+    "mtime": 1779051066.6250877,
+    "hash": "8c25f3f363c75b35fb1c0ce69034c54e"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/docs_revamped/02_components/artifact/README.md": {
+    "mtime": 1779051042.0461705,
+    "hash": "cd18475b564cfc460405a01728dbea0b"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/docs_revamped/02_components/operator/runbook.md": {
+    "mtime": 1779045730.9526882,
+    "hash": "cb52577106f5a735ddb88cd021bb09b8"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/docs_revamped/02_components/operator/README.md": {
+    "mtime": 1779045813.0812182,
+    "hash": "322aecb67662aa67e867bcddcccf50a3"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/manifesto/05_open_questions.md": {
+    "mtime": 1777254311.5128183,
+    "hash": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/manifesto/04_external_facing.md": {
+    "mtime": 1777254388.1287534,
+    "hash": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/manifesto/03_tool_manifest/rates_agent/01_sovereign_bonds_manifest.yml": {
+    "mtime": 1778982035.6296966,
+    "hash": "48f384fdc25ce929deaaf0e356d42cff"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/manifesto/03_tool_manifest/rates_agent/02_ois_manifest.yml": {
+    "mtime": 1778982035.6298978,
+    "hash": "190bff3b5ec675f7a5614f46db5ca259"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/manifesto/01_instruments/rates_agent/00_rates_universe_map.md": {
+    "mtime": 1777221181.6359615,
+    "hash": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/manifesto/01_instruments/rates_agent/06_policy_futures.md": {
+    "mtime": 1777678307.0725892,
+    "hash": "d4fce3b7b8d80b26d9fdec50c6f413a1"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/manifesto/01_instruments/rates_agent/03_bond_futures.md": {
+    "mtime": 1777247437.3913667,
+    "hash": "b8b99347b205d104179c3c98059ef6a0"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/manifesto/01_instruments/rates_agent/02_ois_swaps.md": {
+    "mtime": 1777246689.7344332,
+    "hash": "cd42fcb7997eedaba8c28b4de9dc3c00"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/manifesto/01_instruments/rates_agent/04_inflation_indexed_bonds.md": {
+    "mtime": 1777251512.0043328,
+    "hash": "dff17da31b492dc2492089c77cece763"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/manifesto/01_instruments/rates_agent/05_inflation_swaps.md": {
+    "mtime": 1777251534.1596718,
+    "hash": "73cc36ec8927fdb0d8521ac1976b959d"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/manifesto/01_instruments/rates_agent/01_sovereign_bonds.md": {
+    "mtime": 1777296940.4342346,
+    "hash": "b148a87033a0f86e3af27962deac6db7"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tmp/tmp1.md": {
+    "mtime": 1777921034.439499,
+    "hash": "7d7953b38bc49eda3feff1ce4d7a3bdf"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tmp/tmp5.md": {
+    "mtime": 1778595596.1276813,
+    "hash": "b6645148db95733352118c37732f6fb7"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tmp/tmp4.md": {
+    "mtime": 1777988008.8836327,
+    "hash": "827f9595f05ccb44e0b59b2477f66910"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tmp/xfactor.md": {
+    "mtime": 1778064356.8350275,
+    "hash": "d5213c6913a714813aa8e14811e623ee"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tmp/tmp3.md": {
+    "mtime": 1777928389.7635689,
+    "hash": "06a41d8aeec18235fbed2cecb1f0f85e"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tmp/tmp2.md": {
+    "mtime": 1777945034.3228776,
+    "hash": "e1a7a19beac6e6ae9cc155b07ddcaeee"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tmp/tmp_playbooks/bond_futures.yml": {
+    "mtime": 1779261864.5746512,
+    "hash": "926747cadb69b586140b2edcf8e428be"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tmp/tmp_playbooks/inflation_references.yml": {
+    "mtime": 1779308073.8858483,
+    "hash": "33c52784cb955dafdca51eb873f5179d"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tmp/tmp_playbooks/policy_futures.yml": {
+    "mtime": 1779261870.7310066,
+    "hash": "bee08a715edfc1ebe8237cba6b3c1f7b"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tmp/primitive_expansion/full_plan.md": {
+    "mtime": 1779142366.735854,
+    "hash": "5aabcfbb45dabca19a1a48c3adc51c54"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tmp/primitive_expansion/phase3.md": {
+    "mtime": 1779142135.3374918,
+    "hash": "1a9437c4048939cfea9a8932c5ac7dc3"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tmp/primitive_expansion/phase2.md": {
+    "mtime": 1779156381.6940813,
+    "hash": "0d98ff35fda20ea68539870b7f6c9670"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tmp/primitive_expansion/README.md": {
+    "mtime": 1779141974.4760787,
+    "hash": "4dd149db2745a25110339a8ee628726b"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tmp/primitive_expansion/phase1.md": {
+    "mtime": 1779157350.89182,
+    "hash": "c8ac7a7a391faac0386f87095a6bfbd6"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tmp/primitive_expansion/phase4.md": {
+    "mtime": 1779142178.1158924,
+    "hash": "ea85c0cc534799a5d9e4299fd0edb740"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tmp/primitive_expansion/phase2_5.md": {
+    "mtime": 1779142079.8568568,
+    "hash": "7e97d4f2b2b572becc35921f44404a99"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tmp/automation/primitive_automation/DISCORD_STATUS_QUERIES.md": {
+    "mtime": 1778982062.4997833,
+    "hash": "5b042fa5e6859b54204a9abfa71fa903"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tmp/automation/primitive_automation/TESTING_AND_DB_VALIDATION_POLICY.md": {
+    "mtime": 1778982062.5060062,
+    "hash": "f5a0f74a2d1a839d9cbf662dcd81396f"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tmp/automation/primitive_automation/primitive_runtime_state.yaml": {
+    "mtime": 1778982062.5183191,
+    "hash": "fba420465483cd6e94b9062f6afa2b24"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tmp/automation/primitive_automation/DESIGN_PRINCIPLES.md": {
+    "mtime": 1778982062.498714,
+    "hash": "267054bedb33b760f781a44b6e52c375"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tmp/automation/primitive_automation/CLAUDE_BUILDER_PROMPT.md": {
+    "mtime": 1778982062.496885,
+    "hash": "46736cc41db7511065b81ae061450a29"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tmp/automation/primitive_automation/BACKGROUND_EXECUTION_POLICY.md": {
+    "mtime": 1778982062.495146,
+    "hash": "25e8f22d4205c6e3c103f05c9dfb2a23"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tmp/automation/primitive_automation/OPENCLAW_CRON_RUNBOOK.md": {
+    "mtime": 1778982062.501759,
+    "hash": "0ee9fdb00d6d3572af72ed0e6df49dd5"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tmp/automation/primitive_automation/REPO_REFERENCE_MAP.md": {
+    "mtime": 1778982062.5046155,
+    "hash": "1e3f9a721829be96885f3e47960d122f"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tmp/automation/primitive_automation/QUOTA_AND_RESUME_POLICY.md": {
+    "mtime": 1778982062.503464,
+    "hash": "7cab49a79d839e00d854d412157fe653"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tmp/automation/primitive_automation/README.md": {
+    "mtime": 1778982062.5038319,
+    "hash": "410af866263a88b528f5cb077f62c2d0"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tmp/automation/primitive_automation/ORCHESTRATOR_PROMPT.md": {
+    "mtime": 1778982062.502259,
+    "hash": "99381866b5824a4aedc7f3764fa16089"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tmp/automation/primitive_automation/CODEX_REVIEWER_PROMPT.md": {
+    "mtime": 1778982062.4975822,
+    "hash": "ffcba4c633e4eeaa12352f37673431d4"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tmp/automation/primitive_automation/DISCORD_STATUS_POLICY.md": {
+    "mtime": 1778982062.4993184,
+    "hash": "ab3a1aa06e55f551a7b0e42b74b6a8b5"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tmp/automation/primitive_automation/NO_GO_RULES.md": {
+    "mtime": 1778982062.5013123,
+    "hash": "2715d18f727e76ab29332839996f14a6"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tmp/automation/primitive_automation/DONE_DEFINITION.md": {
+    "mtime": 1778982062.5007904,
+    "hash": "8ae972e02a130ecbd9ae414d9eff0e3c"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tmp/automation/primitive_automation/PRIMITIVE_BUILD_RULES.md": {
+    "mtime": 1778982062.5029333,
+    "hash": "20f3e4bb04945f32c1ef3407883376d1"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tmp/automation/primitive_automation/STANDARD_TOOL_AND_YAML_RULES.md": {
+    "mtime": 1778982062.5051816,
+    "hash": "f60a3cb4dedc5cc95b93c8b44b07ffe2"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tmp/automation/primitive_automation/primitive_catalog.yaml": {
+    "mtime": 1778982062.5140858,
+    "hash": "85e2db6183f5ee70e5fc9abb48341ef0"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tmp/Next_Plan/state.md": {
+    "mtime": 1778531170.5481424,
+    "hash": "a31f748f8c2d4e261a10174c498f9b1d"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tmp/Next_Plan/phase1.md": {
+    "mtime": 1778619724.3108003,
+    "hash": "e673d1f0cf30cf0fdad11c2957699934"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tmp/Next_Plan/plan.md": {
+    "mtime": 1778607890.6606843,
+    "hash": "e7965f5fee140dea8f4ec58be92f52b2"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tmp/Next_Plan/phase0/Week1.md": {
+    "mtime": 1778534750.5721493,
+    "hash": "07bb9cc6c6ecb83b3442621937862b2e"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tmp/Next_Plan/phase0/phase0.md": {
+    "mtime": 1778539432.0768116,
+    "hash": "c7b0c402e249c0356106ded01f6fe1e7"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tmp/Next_Plan/phase0/Week2.md": {
+    "mtime": 1778537814.8743298,
+    "hash": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/tmp/Next_Plan/phase0/test.md": {
+    "mtime": 1778534335.4024222,
+    "hash": "c1ee11e003052ed0f43fee52f3c889ae"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/docs/note 2.pdf": {
+    "mtime": 1774455216.6594381,
+    "hash": "10867767cd1fcfa34b6973557e22f248"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/docs/PDFs/Macro_Copilot_Project.pdf": {
+    "mtime": 1778982035.3518646,
+    "hash": "e4405efc8e12179a278964aac064e3e3"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/docs/PDFs/macro_copilot.pdf": {
+    "mtime": 1778982035.4111226,
+    "hash": "292dbaa1fe7bbd8663e6cf81576a8324"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/docs/PDFs/Macro_Copilot_Tool_Catalogue_Complete_Revised.pdf": {
+    "mtime": 1778982035.3809602,
+    "hash": "695a42c8375e1ae4c51a2f9130576f61"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/docs/PDFs/Macro_Project.pdf": {
+    "mtime": 1778982035.401168,
+    "hash": "53348b110f6145344e176e807b37aabc"
+  },
+  "/Volumes/Student B/Macro/Macro_Copilot/docs/other/'pop_up_representative'.png": {
+    "mtime": 1776906194.9758892,
+    "hash": "ff2f161364ec0a8dd58037562d38f422"
+  }
+}
