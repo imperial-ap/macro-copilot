@@ -2160,8 +2160,8 @@
     "hash": "03f3789a8340642454df064e4057afa2"
   },
   "/Volumes/Student B/Macro/Macro_Copilot/tests/test_operator_registry_consistency.py": {
-    "mtime": 1780110377.9647748,
-    "hash": "3e00c8b1cb01d3ca7090a98f55a0fef1"
+    "mtime": 1780111823.1704834,
+    "hash": "a0be8d0a968137fc47f3871b7188f31e"
   },
   "/Volumes/Student B/Macro/Macro_Copilot/tests/test_real_yield_level_parity.py": {
     "mtime": 1779731367.2889328,
@@ -3664,8 +3664,8 @@
     "hash": "4b92b97fb1eb484325971984194bfb17"
   },
   "/Volumes/Student B/Macro/Macro_Copilot/shared/workflow/registry.py": {
-    "mtime": 1780108310.903405,
-    "hash": "35ab7130322d28aebeba752815325b97"
+    "mtime": 1780111823.1695147,
+    "hash": "009d28b9c6d657522284769065b01991"
   },
   "/Volumes/Student B/Macro/Macro_Copilot/shared/workflow/template_loader.py": {
     "mtime": 1777929662.3095336,
@@ -3700,8 +3700,8 @@
     "hash": "01e1c19304f7279d63b051f0cd7a2f54"
   },
   "/Volumes/Student B/Macro/Macro_Copilot/shared/workflow/executor.py": {
-    "mtime": 1778982035.6415005,
-    "hash": "38ca91d679ab59b2ed8922527aab8cdf"
+    "mtime": 1780111823.1669908,
+    "hash": "cef34fba1474ef245785152b4bb9e705"
   },
   "/Volumes/Student B/Macro/Macro_Copilot/shared/analytics/curve_bootstrap.py": {
     "mtime": 1776809210.3406096,
@@ -4752,7 +4752,7 @@
     "hash": "d02bc2b14dd242c8b5d76468ca6cafba"
   },
   "/Volumes/Student B/Macro/Macro_Copilot/graphify-out/converted/rates_playbook_planning_manifest_784d2d10.md": {
-    "mtime": 1780110718.3943875,
+    "mtime": 1780115584.351423,
     "hash": "411f509e99c9fd44c55add78551d2ad0"
   },
   "/Volumes/Student B/Macro/Macro_Copilot/docs/problems.md": {
